@@ -36,6 +36,7 @@ class RouteMapView extends StatefulWidget {
     this.onRouteTap,
     this.onModeChanged,
     this.popupBuilder,
+    this.initialSelectedId,
   });
 
   final List<RouteMapLocation> locations;
@@ -51,6 +52,7 @@ class RouteMapView extends StatefulWidget {
   final ValueChanged<RouteMapRoute>? onRouteTap;
   final ValueChanged<RouteMapMode>? onModeChanged;
   final RouteMapPopupBuilder? popupBuilder;
+  final String? initialSelectedId;
 
   @override
   State<RouteMapView> createState() => _RouteMapViewState();
@@ -182,6 +184,9 @@ class _RouteMapViewState extends State<RouteMapView> {
     if (!mounted) return;
     _ready = true;
     await _syncPillars(force: true);
+    for (final location in widget.locations) {
+      if (location.id == widget.initialSelectedId) return select(location);
+    }
     fitAll();
   }
 

@@ -1,11 +1,11 @@
 # Graph Report - /Users/deepjyotibaishya/Projects/App/Super-Flutter  (2026-12-07)
 
 ## Corpus Check
-- 565 files · ~500,621 words
+- 566 files · ~502,851 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 3461 nodes · 5322 edges · 130 communities detected
+- 3469 nodes · 5333 edges · 128 communities detected
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 19 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
@@ -138,12 +138,10 @@
 - [[_COMMUNITY_Community 125|Community 125]]
 - [[_COMMUNITY_Community 126|Community 126]]
 - [[_COMMUNITY_Community 127|Community 127]]
-- [[_COMMUNITY_Community 128|Community 128]]
-- [[_COMMUNITY_Community 129|Community 129]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `_` - 125 edges
-2. `package:material_ui/material_ui.dart` - 113 edges
+2. `package:material_ui/material_ui.dart` - 114 edges
 3. `package:equatable/equatable.dart` - 113 edges
 4. `package:injectable/injectable.dart` - 112 edges
 5. `package:flutter_bloc/flutter_bloc.dart` - 94 edges
@@ -169,55 +167,55 @@
 
 ### Community 0 - "Community 0"
 Cohesion: 0.01
-Nodes (435): ../bloc/alerts_bloc.dart, ../bloc/alerts_event.dart, ../bloc/alerts_state.dart, ../bloc/crop_recommendations_bloc.dart, ../bloc/crop_recommendations_event.dart, ../bloc/crop_recommendations_state.dart, ../bloc/crops_list_bloc.dart, ../bloc/crops_list_event.dart (+427 more)
+Nodes (453): ../bloc/alerts_bloc.dart, ../bloc/alerts_event.dart, ../bloc/alerts_state.dart, ../bloc/crop_recommendations_bloc.dart, ../bloc/crop_recommendations_event.dart, ../bloc/crop_recommendations_state.dart, ../bloc/crops_list_bloc.dart, ../bloc/crops_list_event.dart (+445 more)
 
 ### Community 1 - "Community 1"
 Cohesion: 0.01
-Nodes (220): access_policy.dart, access_rule.dart, auth_token.dart, crop_advisory_model.dart, crop_model.dart, device_model.dart, facilities_state.dart, farm_model.dart (+212 more)
+Nodes (244): communication_route_names.dart, ../config/app_config.dart, dashboard_event.dart, dashboard_route_names.dart, dashboard_state.dart, navigator_keys.dart, package:bloc_test/bloc_test.dart, package:flutter_test/flutter_test.dart (+236 more)
 
 ### Community 2 - "Community 2"
 Cohesion: 0.01
-Nodes (241): communication_route_names.dart, ../config/app_config.dart, dashboard_event.dart, dashboard_route_names.dart, dashboard_state.dart, navigator_keys.dart, package:bloc_test/bloc_test.dart, package:flutter_test/flutter_test.dart (+233 more)
+Nodes (216): access_policy.dart, access_rule.dart, auth_token.dart, crop_advisory_model.dart, crop_model.dart, device_model.dart, facilities_state.dart, farm_model.dart (+208 more)
 
 ### Community 3 - "Community 3"
 Cohesion: 0.01
-Nodes (194): add_alert_event.dart, add_alert_state.dart, add_notice_event.dart, add_notice_state.dart, admin_alerts_event.dart, admin_alerts_state.dart, admin_notices_event.dart, admin_notices_state.dart (+186 more)
+Nodes (197): add_alert_event.dart, add_alert_state.dart, add_farm_event.dart, add_farm_state.dart, add_notice_event.dart, add_notice_state.dart, admin_alerts_event.dart, admin_alerts_state.dart (+189 more)
 
 ### Community 4 - "Community 4"
 Cohesion: 0.01
-Nodes (185): ai_sparkle.dart, app_top_bar.dart, confirm_sheet.dart, ../constants/app_constants.dart, ../../../core/constants/app_constants.dart, dart:io, dart:math, image_preview.dart (+177 more)
+Nodes (171): dart:typed_data, ../error/app_exception.dart, ../error/exceptions/forbidden_exception.dart, ../error/exceptions/unauthorized_exception.dart, ../error/exceptions/validation_exception.dart, iot_endpoints.dart, market_endpoints.dart, national_farming_ai_assistant_route_names.dart (+163 more)
 
 ### Community 5 - "Community 5"
 Cohesion: 0.01
-Nodes (169): add_farm_event.dart, add_farm_state.dart, dart:typed_data, iot_endpoints.dart, market_endpoints.dart, ../model/login_model.dart, ../network_constants.dart, ../network_exception_mapper.dart (+161 more)
-
-### Community 6 - "Community 6"
-Cohesion: 0.01
 Nodes (178): GeneratedPluginRegistrant, -registerWithRegistry, geo_map_endpoints.dart, geo_map_state.dart, map_chrome.dart, package:super_flutter/data/geo_map/model/crop_suitability_model.dart, package:super_flutter/data/geo_map/model/district_info_model.dart, package:super_flutter/data/geo_map/model/office_location_model.dart (+170 more)
 
-### Community 7 - "Community 7"
+### Community 6 - "Community 6"
 Cohesion: 0.02
 Nodes (122): app_localizations_en.dart, app_localizations_es.dart, ../../core/constants/assets_names.dart, ../../core/constants/constants.dart, ../../core/constants/design_colors.dart, ../../core/logging/app_logger.dart, ../../core/network/dio_client.dart, ../../core/service/remote_service.dart (+114 more)
 
+### Community 7 - "Community 7"
+Cohesion: 0.02
+Nodes (123): ai_sparkle.dart, app_top_bar.dart, confirm_sheet.dart, ../../../core/constants/app_constants.dart, dart:io, dart:math, image_preview.dart, package:cached_network_image/cached_network_image.dart (+115 more)
+
 ### Community 8 - "Community 8"
 Cohesion: 0.02
-Nodes (110): ../bloc/farm_detail_bloc.dart, ../bloc/farm_detail_event.dart, ../bloc/farm_detail_state.dart, farm_detail_event.dart, farm_detail_state.dart, farm_endpoints.dart, farm_route_names.dart, package:super_flutter/data/crops/model/crop_model.dart (+102 more)
+Nodes (109): ../access/app_features.dart, ../access/feature_registry.dart, admin_communication_route_names.dart, app_shell.dart, crop_detector_route_names.dart, facilities_route_names.dart, farming_assistant_route_names.dart, geo_map_route_names.dart (+101 more)
 
 ### Community 9 - "Community 9"
 Cohesion: 0.02
-Nodes (107): ../core/di/injection.dart, ../core/localization/app_localizations.dart, ../core/ui/theme/app_theme.dart, ../../../domain/auth/repositories/auth_repository.dart, injection.config.dart, package:cupertino_ui/cupertino_ui.dart, package:flutter_localizations/flutter_localizations.dart, package:get_it/get_it.dart (+99 more)
+Nodes (111): ../core/di/injection.dart, ../core/localization/app_localizations.dart, ../core/ui/theme/app_theme.dart, ../../../domain/auth/repositories/auth_repository.dart, injection.config.dart, package:cupertino_ui/cupertino_ui.dart, package:flutter_localizations/flutter_localizations.dart, package:get_it/get_it.dart (+103 more)
 
 ### Community 10 - "Community 10"
 Cohesion: 0.02
-Nodes (97): ../access/app_features.dart, ../access/feature_registry.dart, admin_communication_route_names.dart, app_shell.dart, crop_detector_route_names.dart, facilities_route_names.dart, farming_assistant_route_names.dart, geo_map_route_names.dart (+89 more)
+Nodes (103): package:flutter/services.dart, package:super_flutter/data/communication/model/notice_model.dart, package:super_flutter/data/schemes/model/scheme_application_document_model.dart, package:super_flutter/data/shipments/model/assignment_options_model.dart, package:super_flutter/data/shipments/model/shipment_item_model.dart, package:super_flutter/data/shipments/model/shipment_model.dart, package:super_flutter/data/shipments/model/shipment_options_model.dart, package:super_flutter/data/shipments/model/shipment_party_model.dart (+95 more)
 
 ### Community 11 - "Community 11"
-Cohesion: 0.03
-Nodes (78): ../bloc/crop_detail_bloc.dart, ../bloc/crop_detail_event.dart, ../bloc/crop_detail_state.dart, crop_endpoints.dart, crops_route_names.dart, package:super_flutter/data/crops/model/crop_advisory_model.dart, package:super_flutter/data/crops/model/crop_calendar_model.dart, package:super_flutter/data/crops/model/crop_economics_model.dart (+70 more)
+Cohesion: 0.02
+Nodes (109): ../bloc/farm_detail_bloc.dart, ../bloc/farm_detail_event.dart, ../bloc/farm_detail_state.dart, device_detail_event.dart, device_detail_state.dart, farm_detail_event.dart, farm_detail_state.dart, farm_endpoints.dart (+101 more)
 
 ### Community 12 - "Community 12"
-Cohesion: 0.03
-Nodes (65): package:super_flutter/data/shipments/model/assignment_options_model.dart, package:super_flutter/data/shipments/model/shipment_model.dart, package:super_flutter/data/shipments/model/shipment_options_model.dart, package:super_flutter/features/shipments/presentation/request_shipment/bloc/request_shipment_bloc.dart, package:super_flutter/features/shipments/presentation/request_shipment/bloc/request_shipment_event.dart, package:super_flutter/features/shipments/presentation/request_shipment/bloc/request_shipment_state.dart, package:super_flutter/features/shipments/presentation/shipment_detail/bloc/shipment_detail_bloc.dart, package:super_flutter/features/shipments/presentation/shipment_detail/bloc/shipment_detail_event.dart (+57 more)
+Cohesion: 0.02
+Nodes (95): ../bloc/crop_detail_bloc.dart, ../bloc/crop_detail_event.dart, ../bloc/crop_detail_state.dart, crop_endpoints.dart, crops_route_names.dart, package:super_flutter/data/crops/model/crop_advisory_model.dart, package:super_flutter/data/crops/model/crop_calendar_model.dart, package:super_flutter/data/crops/model/crop_economics_model.dart (+87 more)
 
 ### Community 13 - "Community 13"
 Cohesion: 0.03
@@ -225,23 +223,23 @@ Nodes (55): app_logger.dart, auth_state.dart, dart:async, ../../../../domain/aut
 
 ### Community 14 - "Community 14"
 Cohesion: 0.04
-Nodes (46): ../../app/config/environment.dart, dio_client.dart, ../error/composite_error_reporter.dart, ../error/error_reporter.dart, ../error/logger_error_reporter.dart, error_reporter.dart, interceptors/api_key_interceptor.dart, interceptors/auth_interceptor.dart (+38 more)
+Nodes (51): auth_route_names.dart, login_event.dart, login_state.dart, ../model/login_model.dart, package:super_flutter/domain/auth/entities/auth_session.dart, package:super_flutter/domain/auth/entities/auth_token.dart, package:super_flutter/domain/auth/use_cases/login.dart, package:super_flutter/domain/auth/use_cases/request_otp.dart (+43 more)
 
 ### Community 15 - "Community 15"
-Cohesion: 0.05
-Nodes (46): auth_route_names.dart, login_event.dart, login_state.dart, package:super_flutter/domain/auth/use_cases/login.dart, package:super_flutter/domain/auth/use_cases/request_otp.dart, package:super_flutter/domain/auth/use_cases/verify_otp.dart, package:super_flutter/features/auth/presentation/change_password/screen/change_password_screen.dart, package:super_flutter/features/auth/presentation/login/bloc/login_bloc.dart (+38 more)
+Cohesion: 0.04
+Nodes (46): ../../app/config/environment.dart, dio_client.dart, ../error/composite_error_reporter.dart, ../error/error_reporter.dart, ../error/logger_error_reporter.dart, error_reporter.dart, interceptors/api_key_interceptor.dart, interceptors/auth_interceptor.dart (+38 more)
 
 ### Community 16 - "Community 16"
 Cohesion: 0.04
 Nodes (49): app_localizations.dart, AppLocalizationsEn, cropDurationDays, facilitiesSqm, facilitiesTonnesPerDay, facilitiesWorking, fieldChoose, fieldEnter (+41 more)
 
 ### Community 17 - "Community 17"
-Cohesion: 0.04
-Nodes (40): package:super_flutter/data/schemes/model/scheme_application_document_model.dart, package:super_flutter/data/schemes/model/scheme_application_model.dart, package:super_flutter/data/schemes/model/scheme_model.dart, package:super_flutter/data/shipments/model/shipment_item_model.dart, package:super_flutter/data/shipments/model/shipment_party_model.dart, package:super_flutter/data/shipments/model/shipment_pickup_model.dart, package:super_flutter/data/shipments/model/shipment_vehicle_model.dart, package:super_flutter/features/schemes/presentation/my_applications/bloc/my_applications_bloc.dart (+32 more)
-
-### Community 18 - "Community 18"
 Cohesion: 0.05
 Nodes (32): ../bloc/login_bloc.dart, ../bloc/login_event.dart, ../bloc/login_state.dart, fl_register_plugins(), main(), my_application_activate(), my_application_dispose(), my_application_new() (+24 more)
+
+### Community 18 - "Community 18"
+Cohesion: 0.04
+Nodes (35): ../constants/app_constants.dart, package:flutter/rendering.dart, build, Scaffold, SplashScreen, hideKeyboard, showSnackBar, AiSparkle (+27 more)
 
 ### Community 19 - "Community 19"
 Cohesion: 0.05
@@ -252,8 +250,8 @@ Cohesion: 0.06
 Nodes (35): app_colors.dart, ../../../app/config/flavor.dart, design_colors.dart, AppColorsExt, copyWith, lerp, seedFor, font (+27 more)
 
 ### Community 21 - "Community 21"
-Cohesion: 0.06
-Nodes (34): package:map_forge/map_forge.dart, package:super_flutter/core/constants/asset_constants.dart, route_map_models.dart, next, RouteMapLocation, RouteMapRoute, build, Center (+26 more)
+Cohesion: 0.05
+Nodes (35): package:map_forge/map_forge.dart, package:super_flutter/core/constants/asset_constants.dart, route_map_models.dart, next, RouteMapArgs, RouteMapLocation, RouteMapRoute, build (+27 more)
 
 ### Community 22 - "Community 22"
 Cohesion: 0.09
@@ -276,276 +274,276 @@ Cohesion: 0.09
 Nodes (19): package:super_flutter/data/profile/model/farmer_profile_model.dart, package:super_flutter/features/profile/presentation/edit_profile/bloc/edit_profile_bloc.dart, package:super_flutter/features/profile/presentation/edit_profile/bloc/edit_profile_event.dart, package:super_flutter/features/profile/presentation/edit_profile/bloc/edit_profile_state.dart, package:super_flutter/features/profile/presentation/edit_profile/screen/edit_profile_screen.dart, package:super_flutter/features/profile/presentation/profile/screen/profile_screen.dart, profile_route_names.dart, BlocProvider (+11 more)
 
 ### Community 27 - "Community 27"
-Cohesion: 0.12
-Nodes (16): ../error/app_exception.dart, ../error/exceptions/forbidden_exception.dart, ../error/exceptions/unauthorized_exception.dart, ../error/exceptions/validation_exception.dart, BadRequestException, ForbiddenException, fromDioException, _fromResponse (+8 more)
-
-### Community 28 - "Community 28"
 Cohesion: 0.15
 Nodes (14): _, copyWith, copyWithCompanion, Function, KeyValueRow, KeyValueRowsCompanion, map, ProductRow (+6 more)
 
-### Community 29 - "Community 29"
+### Community 28 - "Community 28"
 Cohesion: 0.15
 Nodes (7): ../app_exception.dart, CacheException, ForbiddenException, ParseException, UnauthorizedException, UnknownException, ValidationException
 
-### Community 30 - "Community 30"
+### Community 29 - "Community 29"
 Cohesion: 0.18
 Nodes (10): archive, crop, crops, farm, FarmEndpoints, photo, photos, transactions (+2 more)
 
-### Community 31 - "Community 31"
+### Community 30 - "Community 30"
 Cohesion: 0.22
 Nodes (8): ../error/exceptions/cache_exception.dart, local_storage.dart, package:flutter_secure_storage/flutter_secure_storage.dart, secure_storage.dart, storage_keys.dart, CacheException, SecureStorage, StorageService
 
-### Community 32 - "Community 32"
+### Community 31 - "Community 31"
 Cohesion: 0.22
 Nodes (3): AppDelegate, FlutterAppDelegate, FlutterImplicitEngineDelegate
 
-### Community 33 - "Community 33"
-Cohesion: 0.22
-Nodes (8): AiSparkle, _AiSparkleState, build, didChangeDependencies, didUpdateWidget, dispose, RepaintBoundary, _sync
-
-### Community 34 - "Community 34"
+### Community 32 - "Community 32"
 Cohesion: 0.32
 Nodes (5): app/app.dart, app/config/app_config.dart, main, main, main
 
-### Community 35 - "Community 35"
+### Community 33 - "Community 33"
 Cohesion: 0.25
 Nodes (7): package:drift/drift.dart, package:drift_flutter/drift_flutter.dart, customStatement, delete, KeyValueRows, LocalDatabase, ProductRows
 
-### Community 36 - "Community 36"
+### Community 34 - "Community 34"
 Cohesion: 0.25
 Nodes (6): environment.dart, flavor.dart, AppConfig, toString, Environment, toString
 
-### Community 37 - "Community 37"
+### Community 35 - "Community 35"
 Cohesion: 0.25
 Nodes (7): advisory, calendar, crop, CropEndpoints, economics, fertilizers, prices
 
-### Community 38 - "Community 38"
+### Community 36 - "Community 36"
 Cohesion: 0.29
 Nodes (6): device, deviceReadings, farmDevices, IotEndpoints, soilSensorAccount, syncFarmDevices
 
-### Community 39 - "Community 39"
+### Community 37 - "Community 37"
 Cohesion: 0.33
 Nodes (3): RegisterGeneratedPlugins(), MainFlutterWindow, NSWindow
 
-### Community 40 - "Community 40"
+### Community 38 - "Community 38"
 Cohesion: 0.4
 Nodes (2): RunnerTests, XCTestCase
 
-### Community 41 - "Community 41"
+### Community 39 - "Community 39"
 Cohesion: 0.4
 Nodes (4): market_model.dart, market_summary_model.dart, MarketPriceModel, UnitModel
 
-### Community 42 - "Community 42"
+### Community 40 - "Community 40"
 Cohesion: 0.5
 Nodes (2): handle_new_rx_page(), Intercept NOTIFY_DEBUGGER_ABOUT_RX_PAGES and touch the pages.
 
-### Community 43 - "Community 43"
+### Community 41 - "Community 41"
 Cohesion: 0.5
 Nodes (3): editFarmFor, farmDetailFor, FarmRouteNames
 
-### Community 44 - "Community 44"
+### Community 42 - "Community 42"
 Cohesion: 0.5
 Nodes (3): CropModel, ShipmentItemModel, UnitModel
 
-### Community 45 - "Community 45"
+### Community 43 - "Community 43"
 Cohesion: 0.5
 Nodes (3): ByCropModel, ByMonthModel, ProductionInsightsModel
 
-### Community 46 - "Community 46"
+### Community 44 - "Community 44"
 Cohesion: 0.5
 Nodes (3): CategoryModel, NoticeModel, PriorityModel
 
-### Community 47 - "Community 47"
+### Community 45 - "Community 45"
 Cohesion: 0.5
 Nodes (3): cropTiles, district, pmTiles
 
-### Community 48 - "Community 48"
+### Community 46 - "Community 46"
 Cohesion: 0.67
 Nodes (2): FlutterSceneDelegate, SceneDelegate
 
-### Community 49 - "Community 49"
+### Community 47 - "Community 47"
 Cohesion: 0.67
 Nodes (2): package:package_info_plus/package_info_plus.dart, Constants
 
-### Community 50 - "Community 50"
+### Community 48 - "Community 48"
 Cohesion: 0.67
 Nodes (2): orEmpty, truncate
 
-### Community 51 - "Community 51"
+### Community 49 - "Community 49"
 Cohesion: 0.67
 Nodes (2): AppException, toString
 
-### Community 52 - "Community 52"
+### Community 50 - "Community 50"
 Cohesion: 0.67
 Nodes (2): cropDetailFor, CropsRouteNames
 
-### Community 53 - "Community 53"
+### Community 51 - "Community 51"
 Cohesion: 0.67
 Nodes (2): editAlertFor, editNoticeFor
 
-### Community 54 - "Community 54"
+### Community 52 - "Community 52"
 Cohesion: 0.67
 Nodes (2): ShipmentVehicleModel, TypeModel
 
-### Community 55 - "Community 55"
+### Community 53 - "Community 53"
 Cohesion: 0.67
 Nodes (2): RoleModel, UserModel
 
-### Community 56 - "Community 56"
+### Community 54 - "Community 54"
 Cohesion: 0.67
 Nodes (2): CropAnalysisModel, DiagnosModel
 
-### Community 57 - "Community 57"
+### Community 55 - "Community 55"
 Cohesion: 0.67
 Nodes (2): favourite, prices
 
-### Community 58 - "Community 58"
+### Community 56 - "Community 56"
 Cohesion: 0.67
 Nodes (2): ByCategoryModel, FacilityStatsModel
 
-### Community 59 - "Community 59"
+### Community 57 - "Community 57"
 Cohesion: 1.0
 Nodes (1): PodsDummy_Pods_Runner
 
-### Community 60 - "Community 60"
+### Community 58 - "Community 58"
 Cohesion: 1.0
 Nodes (1): PodsDummy_Pods_RunnerTests
 
-### Community 61 - "Community 61"
+### Community 59 - "Community 59"
 Cohesion: 1.0
 Nodes (1): MainActivity
 
-### Community 62 - "Community 62"
+### Community 60 - "Community 60"
 Cohesion: 1.0
 Nodes (1): AssetsName
 
-### Community 63 - "Community 63"
+### Community 61 - "Community 61"
 Cohesion: 1.0
 Nodes (1): bearerToken
 
-### Community 64 - "Community 64"
+### Community 62 - "Community 62"
 Cohesion: 1.0
 Nodes (1): report
 
-### Community 65 - "Community 65"
+### Community 63 - "Community 63"
 Cohesion: 1.0
 Nodes (1): RemoteAppSettings
 
-### Community 66 - "Community 66"
+### Community 64 - "Community 64"
 Cohesion: 1.0
 Nodes (1): schemeDetailFor
 
-### Community 67 - "Community 67"
+### Community 65 - "Community 65"
 Cohesion: 1.0
 Nodes (1): shipmentDetailFor
 
-### Community 68 - "Community 68"
+### Community 66 - "Community 66"
 Cohesion: 1.0
 Nodes (1): forCrop
 
-### Community 69 - "Community 69"
+### Community 67 - "Community 67"
 Cohesion: 1.0
 Nodes (1): deviceDetail
 
-### Community 70 - "Community 70"
+### Community 68 - "Community 68"
 Cohesion: 1.0
 Nodes (1): ticketDetailFor
 
-### Community 71 - "Community 71"
+### Community 69 - "Community 69"
 Cohesion: 1.0
 Nodes (1): priceHistory
 
-### Community 72 - "Community 72"
+### Community 70 - "Community 70"
 Cohesion: 1.0
 Nodes (1): noticeDetail
 
-### Community 73 - "Community 73"
+### Community 71 - "Community 71"
 Cohesion: 1.0
 Nodes (1): BlockModel
 
-### Community 74 - "Community 74"
+### Community 72 - "Community 72"
 Cohesion: 1.0
 Nodes (1): TransactionCategoryModel
 
-### Community 75 - "Community 75"
+### Community 73 - "Community 73"
 Cohesion: 1.0
 Nodes (1): SoilTypeModel
 
-### Community 76 - "Community 76"
+### Community 74 - "Community 74"
 Cohesion: 1.0
 Nodes (1): IrrigationTypeModel
 
-### Community 77 - "Community 77"
+### Community 75 - "Community 75"
 Cohesion: 1.0
 Nodes (1): CropStatusModel
 
-### Community 78 - "Community 78"
+### Community 76 - "Community 76"
 Cohesion: 1.0
 Nodes (1): SeasonModel
 
-### Community 79 - "Community 79"
+### Community 77 - "Community 77"
 Cohesion: 1.0
 Nodes (1): OwnershipModel
 
-### Community 80 - "Community 80"
+### Community 78 - "Community 78"
 Cohesion: 1.0
 Nodes (1): ShipmentPartyModel
 
-### Community 81 - "Community 81"
+### Community 79 - "Community 79"
 Cohesion: 1.0
 Nodes (1): QueueSummaryModel
 
-### Community 82 - "Community 82"
+### Community 80 - "Community 80"
 Cohesion: 1.0
 Nodes (1): SuperBoyModel
 
-### Community 83 - "Community 83"
+### Community 81 - "Community 81"
 Cohesion: 1.0
 Nodes (1): NationalFarmingAiAssistantLanguageModel
 
-### Community 84 - "Community 84"
+### Community 82 - "Community 82"
 Cohesion: 1.0
 Nodes (1): NationalFarmingAiAssistantQuestionModel
 
-### Community 85 - "Community 85"
+### Community 83 - "Community 83"
 Cohesion: 1.0
 Nodes (1): NationalFarmingAiAssistantAnswerModel
 
-### Community 86 - "Community 86"
+### Community 84 - "Community 84"
 Cohesion: 1.0
 Nodes (1): LandOwnershipModel
 
-### Community 87 - "Community 87"
+### Community 85 - "Community 85"
 Cohesion: 1.0
 Nodes (1): GenderModel
 
-### Community 88 - "Community 88"
+### Community 86 - "Community 86"
 Cohesion: 1.0
 Nodes (1): CategoryModel
 
-### Community 89 - "Community 89"
+### Community 87 - "Community 87"
 Cohesion: 1.0
 Nodes (1): CallCenterModel
 
-### Community 90 - "Community 90"
+### Community 88 - "Community 88"
 Cohesion: 1.0
 Nodes (1): AssistantAnswerModel
 
-### Community 91 - "Community 91"
+### Community 89 - "Community 89"
 Cohesion: 1.0
 Nodes (1): DistrictModel
 
-### Community 92 - "Community 92"
+### Community 90 - "Community 90"
 Cohesion: 1.0
 Nodes (1): PriorityModel
 
-### Community 93 - "Community 93"
+### Community 91 - "Community 91"
 Cohesion: 1.0
 Nodes (1): SeverityModel
 
-### Community 94 - "Community 94"
+### Community 92 - "Community 92"
 Cohesion: 1.0
 Nodes (1): BannerModel
+
+### Community 93 - "Community 93"
+Cohesion: 1.0
+Nodes (0): 
+
+### Community 94 - "Community 94"
+Cohesion: 1.0
+Nodes (0): 
 
 ### Community 95 - "Community 95"
 Cohesion: 1.0
@@ -679,171 +677,163 @@ Nodes (0):
 Cohesion: 1.0
 Nodes (0): 
 
-### Community 128 - "Community 128"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 129 - "Community 129"
-Cohesion: 1.0
-Nodes (0): 
-
 ## Knowledge Gaps
-- **2480 isolated node(s):** `main`, `openFrom`, `ConfirmSheet`, `BadRequestException`, `main` (+2475 more)
+- **2487 isolated node(s):** `main`, `openFrom`, `ConfirmSheet`, `BadRequestException`, `main` (+2482 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **Thin community `Community 59`** (2 nodes): `PodsDummy_Pods_Runner`, `Pods-Runner-dummy.m`
+- **Thin community `Community 57`** (2 nodes): `PodsDummy_Pods_Runner`, `Pods-Runner-dummy.m`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 60`** (2 nodes): `PodsDummy_Pods_RunnerTests`, `Pods-RunnerTests-dummy.m`
+- **Thin community `Community 58`** (2 nodes): `PodsDummy_Pods_RunnerTests`, `Pods-RunnerTests-dummy.m`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 61`** (2 nodes): `MainActivity`, `MainActivity.kt`
+- **Thin community `Community 59`** (2 nodes): `MainActivity`, `MainActivity.kt`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 62`** (2 nodes): `assets_names.dart`, `AssetsName`
+- **Thin community `Community 60`** (2 nodes): `assets_names.dart`, `AssetsName`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 63`** (2 nodes): `network_constants.dart`, `bearerToken`
+- **Thin community `Community 61`** (2 nodes): `network_constants.dart`, `bearerToken`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 64`** (2 nodes): `error_reporter.dart`, `report`
+- **Thin community `Community 62`** (2 nodes): `error_reporter.dart`, `report`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 65`** (2 nodes): `remote_app_settings.dart`, `RemoteAppSettings`
+- **Thin community `Community 63`** (2 nodes): `remote_app_settings.dart`, `RemoteAppSettings`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 66`** (2 nodes): `schemes_route_names.dart`, `schemeDetailFor`
+- **Thin community `Community 64`** (2 nodes): `schemes_route_names.dart`, `schemeDetailFor`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 67`** (2 nodes): `shipments_route_names.dart`, `shipmentDetailFor`
+- **Thin community `Community 65`** (2 nodes): `shipments_route_names.dart`, `shipmentDetailFor`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 68`** (2 nodes): `national_farming_ai_assistant_route_names.dart`, `forCrop`
+- **Thin community `Community 66`** (2 nodes): `national_farming_ai_assistant_route_names.dart`, `forCrop`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 69`** (2 nodes): `iot_route_names.dart`, `deviceDetail`
+- **Thin community `Community 67`** (2 nodes): `iot_route_names.dart`, `deviceDetail`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 70`** (2 nodes): `support_route_names.dart`, `ticketDetailFor`
+- **Thin community `Community 68`** (2 nodes): `support_route_names.dart`, `ticketDetailFor`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 71`** (2 nodes): `market_route_names.dart`, `priceHistory`
+- **Thin community `Community 69`** (2 nodes): `market_route_names.dart`, `priceHistory`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 72`** (2 nodes): `communication_route_names.dart`, `noticeDetail`
+- **Thin community `Community 70`** (2 nodes): `communication_route_names.dart`, `noticeDetail`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 73`** (2 nodes): `block_model.dart`, `BlockModel`
+- **Thin community `Community 71`** (2 nodes): `block_model.dart`, `BlockModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 74`** (2 nodes): `transaction_category_model.dart`, `TransactionCategoryModel`
+- **Thin community `Community 72`** (2 nodes): `transaction_category_model.dart`, `TransactionCategoryModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 75`** (2 nodes): `soil_type_model.dart`, `SoilTypeModel`
+- **Thin community `Community 73`** (2 nodes): `soil_type_model.dart`, `SoilTypeModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 76`** (2 nodes): `irrigation_type_model.dart`, `IrrigationTypeModel`
+- **Thin community `Community 74`** (2 nodes): `irrigation_type_model.dart`, `IrrigationTypeModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 77`** (2 nodes): `crop_status_model.dart`, `CropStatusModel`
+- **Thin community `Community 75`** (2 nodes): `crop_status_model.dart`, `CropStatusModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 78`** (2 nodes): `season_model.dart`, `SeasonModel`
+- **Thin community `Community 76`** (2 nodes): `season_model.dart`, `SeasonModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 79`** (2 nodes): `ownership_model.dart`, `OwnershipModel`
+- **Thin community `Community 77`** (2 nodes): `ownership_model.dart`, `OwnershipModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 80`** (2 nodes): `shipment_party_model.dart`, `ShipmentPartyModel`
+- **Thin community `Community 78`** (2 nodes): `shipment_party_model.dart`, `ShipmentPartyModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 81`** (2 nodes): `queue_summary_model.dart`, `QueueSummaryModel`
+- **Thin community `Community 79`** (2 nodes): `queue_summary_model.dart`, `QueueSummaryModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 82`** (2 nodes): `super_boy_model.dart`, `SuperBoyModel`
+- **Thin community `Community 80`** (2 nodes): `super_boy_model.dart`, `SuperBoyModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 83`** (2 nodes): `national_farming_ai_assistant_language_model.dart`, `NationalFarmingAiAssistantLanguageModel`
+- **Thin community `Community 81`** (2 nodes): `national_farming_ai_assistant_language_model.dart`, `NationalFarmingAiAssistantLanguageModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 84`** (2 nodes): `national_farming_ai_assistant_question_model.dart`, `NationalFarmingAiAssistantQuestionModel`
+- **Thin community `Community 82`** (2 nodes): `national_farming_ai_assistant_question_model.dart`, `NationalFarmingAiAssistantQuestionModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 85`** (2 nodes): `national_farming_ai_assistant_answer_model.dart`, `NationalFarmingAiAssistantAnswerModel`
+- **Thin community `Community 83`** (2 nodes): `national_farming_ai_assistant_answer_model.dart`, `NationalFarmingAiAssistantAnswerModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 86`** (2 nodes): `land_ownership_model.dart`, `LandOwnershipModel`
+- **Thin community `Community 84`** (2 nodes): `land_ownership_model.dart`, `LandOwnershipModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 87`** (2 nodes): `gender_model.dart`, `GenderModel`
+- **Thin community `Community 85`** (2 nodes): `gender_model.dart`, `GenderModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 88`** (2 nodes): `category_model.dart`, `CategoryModel`
+- **Thin community `Community 86`** (2 nodes): `category_model.dart`, `CategoryModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 89`** (2 nodes): `call_center_model.dart`, `CallCenterModel`
+- **Thin community `Community 87`** (2 nodes): `call_center_model.dart`, `CallCenterModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 90`** (2 nodes): `assistant_answer_model.dart`, `AssistantAnswerModel`
+- **Thin community `Community 88`** (2 nodes): `assistant_answer_model.dart`, `AssistantAnswerModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 91`** (2 nodes): `district_model.dart`, `DistrictModel`
+- **Thin community `Community 89`** (2 nodes): `district_model.dart`, `DistrictModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 92`** (2 nodes): `priority_model.dart`, `PriorityModel`
+- **Thin community `Community 90`** (2 nodes): `priority_model.dart`, `PriorityModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 93`** (2 nodes): `severity_model.dart`, `SeverityModel`
+- **Thin community `Community 91`** (2 nodes): `severity_model.dart`, `SeverityModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 94`** (2 nodes): `banner_model.dart`, `BannerModel`
+- **Thin community `Community 92`** (2 nodes): `banner_model.dart`, `BannerModel`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 95`** (1 nodes): `Package.swift`
+- **Thin community `Community 93`** (1 nodes): `Package.swift`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 96`** (1 nodes): `FlutterGeneratedPluginSwiftPackage.swift`
+- **Thin community `Community 94`** (1 nodes): `FlutterGeneratedPluginSwiftPackage.swift`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 97`** (1 nodes): `Runner-Bridging-Header.h`
+- **Thin community `Community 95`** (1 nodes): `Runner-Bridging-Header.h`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 98`** (1 nodes): `GeneratedPluginRegistrant.h`
+- **Thin community `Community 96`** (1 nodes): `GeneratedPluginRegistrant.h`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 99`** (1 nodes): `Package.swift`
+- **Thin community `Community 97`** (1 nodes): `Package.swift`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 100`** (1 nodes): `FlutterGeneratedPluginSwiftPackage.swift`
+- **Thin community `Community 98`** (1 nodes): `FlutterGeneratedPluginSwiftPackage.swift`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 101`** (1 nodes): `Pods-Runner-umbrella.h`
+- **Thin community `Community 99`** (1 nodes): `Pods-Runner-umbrella.h`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 102`** (1 nodes): `Pods-RunnerTests-umbrella.h`
+- **Thin community `Community 100`** (1 nodes): `Pods-RunnerTests-umbrella.h`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 103`** (1 nodes): `my_application.h`
+- **Thin community `Community 101`** (1 nodes): `my_application.h`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 104`** (1 nodes): `generated_plugin_registrant.h`
+- **Thin community `Community 102`** (1 nodes): `generated_plugin_registrant.h`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 103`** (1 nodes): `build.gradle.kts`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 104`** (1 nodes): `settings.gradle.kts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 - **Thin community `Community 105`** (1 nodes): `build.gradle.kts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 106`** (1 nodes): `settings.gradle.kts`
+- **Thin community `Community 106`** (1 nodes): `app_button.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 107`** (1 nodes): `build.gradle.kts`
+- **Thin community `Community 107`** (1 nodes): `app_constants.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 108`** (1 nodes): `app_button.dart`
+- **Thin community `Community 108`** (1 nodes): `asset_constants.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 109`** (1 nodes): `app_constants.dart`
+- **Thin community `Community 109`** (1 nodes): `storage_keys.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 110`** (1 nodes): `asset_constants.dart`
+- **Thin community `Community 110`** (1 nodes): `flavor.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 111`** (1 nodes): `storage_keys.dart`
+- **Thin community `Community 111`** (1 nodes): `help_desk_route_names.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 112`** (1 nodes): `flavor.dart`
+- **Thin community `Community 112`** (1 nodes): `auth_route_names.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 113`** (1 nodes): `help_desk_route_names.dart`
+- **Thin community `Community 113`** (1 nodes): `crop_detector_route_names.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 114`** (1 nodes): `auth_route_names.dart`
+- **Thin community `Community 114`** (1 nodes): `dashboard_route_names.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 115`** (1 nodes): `crop_detector_route_names.dart`
+- **Thin community `Community 115`** (1 nodes): `super_awesome_route_names.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 116`** (1 nodes): `dashboard_route_names.dart`
+- **Thin community `Community 116`** (1 nodes): `profile_route_names.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 117`** (1 nodes): `super_awesome_route_names.dart`
+- **Thin community `Community 117`** (1 nodes): `farming_assistant_route_names.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 118`** (1 nodes): `profile_route_names.dart`
+- **Thin community `Community 118`** (1 nodes): `production_route_names.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 119`** (1 nodes): `farming_assistant_route_names.dart`
+- **Thin community `Community 119`** (1 nodes): `meetings_route_names.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 120`** (1 nodes): `production_route_names.dart`
+- **Thin community `Community 120`** (1 nodes): `geo_map_route_names.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 121`** (1 nodes): `meetings_route_names.dart`
+- **Thin community `Community 121`** (1 nodes): `ui_gallery_route_names.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 122`** (1 nodes): `geo_map_route_names.dart`
+- **Thin community `Community 122`** (1 nodes): `facilities_route_names.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 123`** (1 nodes): `ui_gallery_route_names.dart`
+- **Thin community `Community 123`** (1 nodes): `auth_status.dart`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 124`** (1 nodes): `facilities_route_names.dart`
+- **Thin community `Community 124`** (1 nodes): `utils.h`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 125`** (1 nodes): `auth_status.dart`
+- **Thin community `Community 125`** (1 nodes): `win32_window.h`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 126`** (1 nodes): `utils.h`
+- **Thin community `Community 126`** (1 nodes): `resource.h`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 127`** (1 nodes): `win32_window.h`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 128`** (1 nodes): `resource.h`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 129`** (1 nodes): `generated_plugin_registrant.h`
+- **Thin community `Community 127`** (1 nodes): `generated_plugin_registrant.h`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `package:material_ui/material_ui.dart` connect `Community 4` to `Community 0`, `Community 33`, `Community 2`, `Community 5`, `Community 6`, `Community 7`, `Community 8`, `Community 9`, `Community 10`, `Community 11`, `Community 12`, `Community 15`, `Community 18`, `Community 20`, `Community 21`, `Community 23`, `Community 26`?**
-  _High betweenness centrality (0.199) - this node is a cross-community bridge._
-- **Why does `package:equatable/equatable.dart` connect `Community 1` to `Community 2`, `Community 3`, `Community 5`, `Community 6`, `Community 8`, `Community 9`, `Community 10`, `Community 11`, `Community 12`, `Community 13`, `Community 15`, `Community 17`, `Community 21`, `Community 23`, `Community 25`, `Community 26`?**
-  _High betweenness centrality (0.191) - this node is a cross-community bridge._
-- **Why does `package:injectable/injectable.dart` connect `Community 3` to `Community 2`, `Community 5`, `Community 6`, `Community 7`, `Community 8`, `Community 9`, `Community 11`, `Community 13`, `Community 14`, `Community 15`?**
-  _High betweenness centrality (0.093) - this node is a cross-community bridge._
+- **Why does `package:material_ui/material_ui.dart` connect `Community 0` to `Community 1`, `Community 4`, `Community 5`, `Community 6`, `Community 7`, `Community 8`, `Community 9`, `Community 10`, `Community 11`, `Community 12`, `Community 14`, `Community 17`, `Community 18`, `Community 20`, `Community 21`, `Community 23`, `Community 26`?**
+  _High betweenness centrality (0.207) - this node is a cross-community bridge._
+- **Why does `package:equatable/equatable.dart` connect `Community 2` to `Community 1`, `Community 3`, `Community 4`, `Community 5`, `Community 8`, `Community 9`, `Community 10`, `Community 11`, `Community 12`, `Community 13`, `Community 14`, `Community 21`, `Community 23`, `Community 25`, `Community 26`?**
+  _High betweenness centrality (0.143) - this node is a cross-community bridge._
+- **Why does `package:flutter_bloc/flutter_bloc.dart` connect `Community 3` to `Community 0`, `Community 1`, `Community 5`, `Community 8`, `Community 9`, `Community 10`, `Community 11`, `Community 12`, `Community 14`, `Community 17`, `Community 26`?**
+  _High betweenness centrality (0.111) - this node is a cross-community bridge._
 - **What connects `main`, `openFrom`, `ConfirmSheet` to the rest of the system?**
-  _2480 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _2487 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.01 - nodes in this community are weakly interconnected._
 - **Should `Community 1` be split into smaller, more focused modules?**

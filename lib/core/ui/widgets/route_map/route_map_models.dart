@@ -87,3 +87,31 @@ List<MapPoint> decodePolyline(String encoded, {int precision = 5}) {
   }
   return points;
 }
+
+class RouteMapArgs extends Equatable {
+  const RouteMapArgs({
+    required this.title,
+    this.subtitle,
+    this.locations = const [],
+    this.routes = const [],
+    this.initialMode = RouteMapMode.twoD,
+    this.selectedLocationId,
+  });
+
+  final String title;
+  final String? subtitle;
+  final List<RouteMapLocation> locations;
+  final List<RouteMapRoute> routes;
+  final RouteMapMode initialMode;
+  final String? selectedLocationId;
+
+  @override
+  List<Object?> get props => [
+    title,
+    subtitle,
+    locations,
+    routes,
+    initialMode,
+    selectedLocationId,
+  ];
+}
