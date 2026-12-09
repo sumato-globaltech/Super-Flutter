@@ -2,7 +2,7 @@
 
 Goal: `RouteMapView` can track the user's current location, call back every N metres (default 10 m), and share each point with the server. It should keep working when the app is minimised and when the phone is locked, on both Android and iOS. The user must be told exactly which permission to choose, and what will not work if they choose the wrong one.
 
-Status: **plan waiting for approval**. Answer the open questions below before starting T1.
+Status: **approved 2026-12-09**. T6 is blocked until the backend has an endpoint (none exists in `dam` yet).
 
 **Done when** (same as `TASKS.md`): `dart analyze` clean · `flutter test` green · verified in the running app on a real device · `graphify update .`
 
@@ -32,23 +32,29 @@ On iOS the app must show: *"Live location stops if you close the app from the ap
 
 ## Design
 
-Tracking does **not** live inside the map widget, because that would stop it when the user leaves the screen.
+Tracking runs **only while the map screen is open** (Q2): `RouteMapView` starts it when mounted and stops it when disposed. Minimised and locked still work, because the screen stays mounted underneath.
 
 ```
-LocationTrackingService (core, singleton) ──stream──▶ RouteMapView (blue dot + callback)
-          │                                  └──────▶ LiveLocationRepository ─▶ drift queue ─▶ server
-          └── LocationPermissionService ─▶ LocationPermissionSheet (explains what to tap)
+RouteMapView (trackUserLocation: true) ──start/stop──▶ LocationTrackingService (core)
+     ▲                                                     │ stream, 10 m filter
+     └──────────── onUserLocationChanged ◀────────────────┘
+                          │
+                          └──▶ caller / LiveLocation API (one point per request, in-memory retry)
+
+LocationPermissionService ─▶ LocationPermissionSheet (explains what to tap)
 ```
 
 New `RouteMapView` options: `trackUserLocation`, `distanceFilterMeters` (default `10`), `onUserLocationChanged`, `followUser`, and a re-centre button. The same options are added to `RouteMapArgs` so they can be passed when navigating.
 
 ## Tasks
 
-### T1 — Packages and platform setup
-- [ ] Add `geolocator` and `permission_handler`
-- [ ] Android permissions: `ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`, `ACCESS_BACKGROUND_LOCATION`, `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_LOCATION`, `POST_NOTIFICATIONS`, `WAKE_LOCK`
-- [ ] iOS: `NSLocationWhenInUseUsageDescription`, `NSLocationAlwaysAndWhenInUseUsageDescription`, `UIBackgroundModes` → `location`, `permission_handler` Podfile macros
-- [ ] Check: the app builds and runs on Android and iOS
+### T1 — Packages and platform setup ✅ done 2026-12-09
+- [x] Add `geolocator` (^14.0.1) and `permission_handler` (^13.1.1)
+- [x] Android permissions: `ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`, `ACCESS_BACKGROUND_LOCATION`, `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_LOCATION`, `POST_NOTIFICATIONS`, `WAKE_LOCK` (geolocator's plugin already declares its `location` foreground service)
+- [x] `compileSdk` raised from 36 to 37 (required by `permission_handler_android`); `targetSdk` unchanged
+- [x] iOS: `NSLocationWhenInUseUsageDescription`, `NSLocationAlwaysAndWhenInUseUsageDescription`, `UIBackgroundModes` → `location`. The project uses Swift Package Manager (no Podfile), where `permission_handler` turns location on from these Info.plist keys; confirm on a device in T2.
+- [x] Check: `development` debug APK and iOS debug (no codesign) both build; merged Android manifest contains every permission and the location service
+- [x] No regressions: analyzer 23 issues (24 before), the 13 failing tests (dashboard, router redirect, app features order) fail identically on the previous commit
 
 ### T2 — `LocationPermissionService`
 - [ ] Work out the exact state: location off · denied · permanently denied · "while using" only · approximate only · notifications blocked · fully granted
@@ -75,11 +81,12 @@ New `RouteMapView` options: `trackUserLocation`, `distanceFilterMeters` (default
 - [ ] Check: run on a device
 
 ### T6 — Upload to the server
-- [ ] API via `sf make api -X POST` (endpoint and body still to be decided, see Q1)
-- [ ] drift queue for offline points; batch upload, retries with backoff, auth token from the existing Dio client
+- [ ] **Blocked:** backend endpoint needed in `dam` (none exists yet)
+- [ ] API via `sf make api -X POST`, one point per request
+- [ ] Small in-memory retry queue while the screen is open (no drift table); auth token from the existing Dio client
 - [ ] Check: tests, plus airplane-mode on/off on a device
 
-### T7 — Android killed-state (optional)
+### T7 — Android killed-state (skipped for now, Q3)
 - [ ] Background service that keeps tracking and uploading after the app is swiped away
 - [ ] "Stop sharing" action on the notification
 - [ ] Battery-optimisation prompt with an explanation
@@ -99,6 +106,6 @@ New `RouteMapView` options: `trackUserLocation`, `distanceFilterMeters` (default
 
 ## Open questions
 
-- [ ] **Q1 — Server API:** endpoint URL and request body, e.g. `{lat, lng, accuracy, speed, recorded_at}`. One point or a batch per request?
-- [ ] **Q2 — When does sharing run?** Recommended: a trip with Start/Stop that keeps running after leaving the map screen. Alternative: only while the map screen is open.
-- [ ] **Q3 — Android killed-state:** `flutter_background_service` (free, more code), Transistorsoft (paid), or skip for now? Recommended: skip in the first version and do T7 after T1–T6 work.
+- [x] **Q1 — Server API:** one point per request. Endpoint URL and body still needed; `dam` has no live-location route yet.
+- [x] **Q2 — When does sharing run?** Only while the map screen is open.
+- [x] **Q3 — Android killed-state:** skipped for now.

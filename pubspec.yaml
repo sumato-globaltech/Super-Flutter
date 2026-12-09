@@ -72,6 +72,8 @@ dependencies:
   firebase_core: ^5.2.0
   map_forge:
     path: ../map_forge
+  geolocator: ^14.0.1
+  permission_handler: ^13.1.1
 
 dev_dependencies:
   flutter_test:
