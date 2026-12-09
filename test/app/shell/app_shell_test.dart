@@ -32,14 +32,42 @@ AuthState signedIn(String role, Set<String> permissions) => AuthState(
   ),
 );
 
-final farmer = signedIn(Roles.farmer, {Permissions.shipmentsRequest});
-final driver = signedIn(Roles.driver, {Permissions.shipmentsDrive});
+final viewer = signedIn(Roles.user, {'reports.view'});
+final admin = signedIn(Roles.admin, {});
+
+AppFeature _named(
+  String id,
+  String label,
+  int priority, {
+  AccessRule rule = const AccessRule.signedIn(),
+}) => AppFeature(
+  id: id,
+  path: id == 'home' ? '/dashboard' : '/$id',
+  rule: rule,
+  title: (_) => label,
+  icon: Icons.circle,
+  tab: AppTab(icon: Icons.circle, activeIcon: Icons.circle, priority: priority),
+);
+
+/// Home for everyone, Reports by permission, Admin by role, Info public.
+final roleTabs = FeatureRegistry([
+  _named('home', 'Home', 0),
+  _named(
+    'reports',
+    'Reports',
+    10,
+    rule: const AccessRule.permission('reports.view'),
+  ),
+  _named('admin', 'Admin', 10, rule: const AccessRule.role(Roles.admin)),
+  _named('info', 'Info', 20, rule: const AccessRule.public()),
+]);
 
 Future<GoRouter> pumpShell(
   WidgetTester tester,
   AuthCubit cubit, {
   FeatureRegistry? registry,
 }) async {
+  registry ??= roleTabs;
   final router = GoRouter(
     initialLocation: '/dashboard',
     routes: [
@@ -97,38 +125,32 @@ void main() {
 
   setUp(() => cubit = MockAuthCubit());
 
-  testWidgets('farmer gets their five tabs and starts on home', (tester) async {
-    when(() => cubit.state).thenReturn(farmer);
+  testWidgets('a viewer gets their tabs and starts on home', (tester) async {
+    when(() => cubit.state).thenReturn(viewer);
     await pumpShell(tester, cubit);
 
-    expect(barLabels(tester), [
-      'Home',
-      'Farms',
-      'Shipments',
-      'Market',
-      'Schemes',
-    ]);
+    expect(barLabels(tester), ['Home', 'Reports', 'Info']);
     expect(selectedTab(tester), 0);
     expect(find.text('home screen'), findsOneWidget);
   });
 
-  testWidgets('driver does not see farm tabs', (tester) async {
-    when(() => cubit.state).thenReturn(driver);
+  testWidgets('an admin does not see the viewer tabs', (tester) async {
+    when(() => cubit.state).thenReturn(admin);
     await pumpShell(tester, cubit);
 
-    expect(barLabels(tester), ['Home', 'Shipments', 'Market', 'Schemes']);
+    expect(barLabels(tester), ['Home', 'Admin', 'Info']);
   });
 
   testWidgets('tapping a tab opens it and keeps home alive', (tester) async {
-    when(() => cubit.state).thenReturn(farmer);
+    when(() => cubit.state).thenReturn(viewer);
     final router = await pumpShell(tester, cubit);
 
-    await tester.tap(find.text('Market'));
+    await tester.tap(find.text('Info'));
     await tester.pumpAndSettle();
 
-    expect(selectedTab(tester), 3);
+    expect(selectedTab(tester), 2);
     expect(find.text('Coming soon'), findsOneWidget);
-    expect(router.routerDelegate.currentConfiguration.uri.path, '/market');
+    expect(router.routerDelegate.currentConfiguration.uri.path, '/info');
 
     await tester.tap(find.text('Home'));
     await tester.pumpAndSettle();
@@ -139,19 +161,19 @@ void main() {
   testWidgets('tabs follow access changes live', (tester) async {
     final states = StreamController<AuthState>();
     addTearDown(states.close);
-    whenListen(cubit, states.stream, initialState: farmer);
+    whenListen(cubit, states.stream, initialState: viewer);
     await pumpShell(tester, cubit);
-    expect(barLabels(tester), contains('Farms'));
+    expect(barLabels(tester), contains('Reports'));
 
-    when(() => cubit.state).thenReturn(driver);
-    states.add(driver);
+    when(() => cubit.state).thenReturn(admin);
+    states.add(admin);
     await tester.pumpAndSettle();
 
-    expect(barLabels(tester), ['Home', 'Shipments', 'Market', 'Schemes']);
+    expect(barLabels(tester), ['Home', 'Admin', 'Info']);
   });
 
   testWidgets('more than five tabs puts the rest behind More', (tester) async {
-    when(() => cubit.state).thenReturn(farmer);
+    when(() => cubit.state).thenReturn(viewer);
     final registry = FeatureRegistry([
       tab('home', 0),
       for (var i = 1; i < 7; i++) tab('t$i', i),
@@ -177,10 +199,10 @@ void main() {
   });
 
   testWidgets('back on another tab returns to home first', (tester) async {
-    when(() => cubit.state).thenReturn(farmer);
+    when(() => cubit.state).thenReturn(viewer);
     final router = await pumpShell(tester, cubit);
 
-    await tester.tap(find.text('Schemes'));
+    await tester.tap(find.text('Info'));
     await tester.pumpAndSettle();
     await tester.binding.handlePopRoute();
     await tester.pumpAndSettle();
@@ -190,7 +212,7 @@ void main() {
   });
 
   testWidgets('a single destination shows no bottom bar', (tester) async {
-    when(() => cubit.state).thenReturn(farmer);
+    when(() => cubit.state).thenReturn(viewer);
     await pumpShell(tester, cubit, registry: FeatureRegistry([tab('home', 0)]));
 
     expect(find.byType(AppBottomBar), findsNothing);

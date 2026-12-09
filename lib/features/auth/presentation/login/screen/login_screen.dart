@@ -51,8 +51,8 @@ class _LoginViewState extends State<LoginView> {
     super.initState();
     _loginBloc = context.read<LoginBloc>();
     if (kDebugMode) {
-      _emailController.text = 'super-admin@test.test';
-      _passwordController.text = 'sumato@1234';
+      _emailController.text = 'admin@example.com';
+      _passwordController.text = 'password';
     }
   }
 

@@ -4,7 +4,7 @@
 version: 1
 project:
   name: super_flutter
-  organization: tech.sumato
+  organization: com.example
   type: flutter
 architecture:
   name: sumato_standard

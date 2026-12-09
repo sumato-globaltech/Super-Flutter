@@ -31,17 +31,17 @@ class Constants {
     // deviceIpAddress = await Utils.getDeviceIpAddress();
   }
 
-  static const String appName = 'Kheti Manu';
+  static const String appName = 'Super Flutter';
   // key
   static const String keyLoginButton = "keyLoginButton";
   static const int otpResendSeconds = 120;
   // key
-  static const String appFullName = 'Unified Digital Agriculture Ecosystem';
+  static const String appFullName = 'Super Flutter';
   static const double elevation = 0;
 
-  static const String companyName = 'Sumato Globaltech Pvt. Ltd.';
+  static const String companyName = 'Example Inc.';
   static const String companySite = '';
-  static const String supportEmail = 'sumatoglobal@gmail.com';
+  static const String supportEmail = 'support@example.com';
   static const String privacyPolicyUrl = '';
   static const String currencySymbol = '₹';
   static const String remoteAppConfig = 'config';

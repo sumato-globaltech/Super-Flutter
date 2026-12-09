@@ -3,35 +3,16 @@ import 'package:equatable/equatable.dart';
 import 'access_rule.dart';
 import 'user.dart';
 
-/// Role values sent by the API (`App\Enums\UserRole`).
+/// Role values sent by the API. Add the roles your backend defines.
 abstract final class Roles {
   static const superAdmin = 'super-admin';
   static const admin = 'admin';
-  static const stateOfficer = 'state_officer';
-  static const districtOfficer = 'district_officer';
-  static const callCenterAgent = 'call_center_agent';
-  static const farmer = 'farmer';
-  static const vendor = 'vendor';
-  static const driver = 'driver';
+  static const user = 'user';
 }
 
-/// Permissions the app checks (`<module>.<feature>` in `config/access.php`).
-abstract final class Permissions {
-  static const schemesView = 'schemes.view';
-  static const productionView = 'production.view';
-  static const productionManage = 'production.manage';
-  static const helpdeskManage = 'helpdesk.manage';
-  static const noticesManage = 'notices.manage';
-  static const alertsManage = 'alerts.manage';
-  static const cropDetectorUse = 'crop_detector.use';
-  static const farmingAssistantUse = 'farming_assistant.use';
-  static const nationalFarmingAiAssistantUse =
-      'national_farming_ai_assistant.use';
-  static const shipmentsRequest = 'shipments.request';
-  static const shipmentsHandle = 'shipments.handle';
-  static const shipmentsDrive = 'shipments.drive';
-  static const geoMapView = 'geo_map.view';
-}
+/// Permissions the app checks (`<module>.<feature>`). Add one per feature
+/// rule, e.g. `static const ordersView = 'orders.view';`.
+abstract final class Permissions {}
 
 /// What the signed-in user may do, as the API reported it on login or `/me`.
 class AccessPolicy extends Equatable {

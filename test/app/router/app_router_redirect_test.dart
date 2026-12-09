@@ -1,16 +1,28 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:super_flutter/app/access/feature_registry.dart';
 import 'package:super_flutter/app/router/app_router.dart';
 import 'package:super_flutter/app/router/routes_names.dart';
+import 'package:super_flutter/core/localization/app_localizations.dart';
 import 'package:super_flutter/domain/auth/entities/access_policy.dart';
+import 'package:super_flutter/domain/auth/entities/access_rule.dart';
 import 'package:super_flutter/features/auth/routes/auth_route_names.dart';
 import 'package:super_flutter/features/auth/session/bloc/auth_state.dart';
 import 'package:super_flutter/features/dashboard/routes/dashboard_route_names.dart';
-import 'package:super_flutter/features/geo_map/routes/geo_map_route_names.dart';
+
+String _title(AppLocalizations l10n) => l10n.home;
+
+AppFeature _feature(String path, AccessRule rule) => AppFeature(
+  id: path,
+  path: path,
+  rule: rule,
+  title: _title,
+  icon: Icons.circle,
+);
 
 void main() {
   const login = AuthRouteNames.login;
   const dashboard = DashboardRouteNames.dashboard;
-  const geoMap = GeoMapRouteNames.root;
 
   String? redirect(String location, AuthStatus status, {bool update = false}) =>
       resolveRedirect(
@@ -35,7 +47,7 @@ void main() {
 
       // Changed, the screen lets go; it can still be opened on purpose.
       expect(redirect(change, AuthStatus.authenticated), isNull);
-      expect(redirect(login, AuthStatus.authenticated), geoMap);
+      expect(redirect(login, AuthStatus.authenticated), dashboard);
       // Signed out from it, the user goes to login.
       expect(redirect(change, AuthStatus.unauthenticated), login);
     });
@@ -55,9 +67,9 @@ void main() {
       );
     });
 
-    test('app launch opens the geo map directly for now', () {
-      expect(redirect(RouteNames.splash, AuthStatus.unauthenticated), geoMap);
-      expect(redirect(RouteNames.splash, AuthStatus.authenticated), geoMap);
+    test('app launch goes to login or home', () {
+      expect(redirect(RouteNames.splash, AuthStatus.unauthenticated), login);
+      expect(redirect(RouteNames.splash, AuthStatus.authenticated), dashboard);
     });
 
     test('unauthenticated users are kept on login', () {
@@ -66,43 +78,42 @@ void main() {
     });
 
     test('authenticated users leave login and can browse freely', () {
-      expect(redirect(login, AuthStatus.authenticated), geoMap);
+      expect(redirect(login, AuthStatus.authenticated), dashboard);
       expect(redirect(dashboard, AuthStatus.authenticated), isNull);
       expect(redirect('/anything', AuthStatus.authenticated), isNull);
     });
 
     group('access', () {
-      const farmer = AccessPolicy(
+      final registry = FeatureRegistry([
+        _feature('/reports', const AccessRule.permission('reports.view')),
+        _feature('/admin', const AccessRule.role(Roles.admin)),
+        _feature('/info', const AccessRule.public()),
+      ]);
+      const viewer = AccessPolicy(
         isSignedIn: true,
-        role: Roles.farmer,
-        permissions: {Permissions.shipmentsRequest},
-        profileActive: true,
+        role: Roles.user,
+        permissions: {'reports.view'},
       );
-      const driver = AccessPolicy(
-        isSignedIn: true,
-        role: Roles.driver,
-        permissions: {Permissions.shipmentsDrive},
-        profileActive: true,
-      );
+      const admin = AccessPolicy(isSignedIn: true, role: Roles.admin);
 
       String? open(String location, AccessPolicy access) => resolveRedirect(
         location: location,
         status: AuthStatus.authenticated,
         updateRequired: false,
         access: access,
+        registry: registry,
       );
 
       test('allowed routes open', () {
-        expect(open('/farms', farmer), isNull);
-        expect(open('/farms/01ABC', farmer), isNull);
-        expect(open('/shipments', driver), isNull);
-        expect(open('/market', driver), isNull);
+        expect(open('/reports', viewer), isNull);
+        expect(open('/reports/01ABC', viewer), isNull);
+        expect(open('/admin', admin), isNull);
+        expect(open('/info', viewer), isNull);
       });
 
       test('a route the user may not use goes home', () {
-        expect(open('/farms', driver), dashboard);
-        expect(open('/help-desk', farmer), dashboard);
-        expect(open('/admin/notices', farmer), dashboard);
+        expect(open('/reports', admin), dashboard);
+        expect(open('/admin', viewer), dashboard);
       });
 
       test('home never redirects, even without user details', () {
@@ -111,8 +122,11 @@ void main() {
       });
 
       test('without details only public and signed-in routes open', () {
-        expect(open('/market', AccessPolicy.signedInWithoutDetails), isNull);
-        expect(open('/farms', AccessPolicy.signedInWithoutDetails), dashboard);
+        expect(open('/info', AccessPolicy.signedInWithoutDetails), isNull);
+        expect(
+          open('/reports', AccessPolicy.signedInWithoutDetails),
+          dashboard,
+        );
       });
     });
 

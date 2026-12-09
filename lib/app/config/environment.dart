@@ -18,8 +18,8 @@ class Environment {
 
   factory Environment.development() => const Environment(
     flavor: Flavor.development,
-    appName: 'Kheti Manu Dev',
-    apiBaseUrl: 'http://dam.test',
+    appName: 'Super Flutter Dev',
+    apiBaseUrl: 'http://localhost:8000',
     databaseName: 'flutter_kit_dev',
     apiKey: String.fromEnvironment(
       'API_KEY',
@@ -36,8 +36,8 @@ class Environment {
 
   factory Environment.staging() => const Environment(
     flavor: Flavor.staging,
-    appName: 'Kheti Manu Staging',
-    apiBaseUrl: 'https://agri-erp.sumato.tech',
+    appName: 'Super Flutter Staging',
+    apiBaseUrl: 'https://staging.api.example.com',
     databaseName: 'flutter_kit_staging',
     enableHttpLogging: true,
     showFlavorBanner: true,
@@ -46,8 +46,8 @@ class Environment {
 
   factory Environment.production() => const Environment(
     flavor: Flavor.production,
-    appName: 'Kheti Manu',
-    apiBaseUrl: 'https://agri-erp.sumato.tech',
+    appName: 'Super Flutter',
+    apiBaseUrl: 'https://api.example.com',
     databaseName: 'flutter_kit',
   );
 

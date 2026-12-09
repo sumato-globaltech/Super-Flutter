@@ -8,7 +8,7 @@
 PRODUCT_NAME = my_app
 
 // The application's bundle identifier
-PRODUCT_BUNDLE_IDENTIFIER = tech.sumato.superflutter
+PRODUCT_BUNDLE_IDENTIFIER = com.example.superFlutter
 
 // The copyright displayed in application information
-PRODUCT_COPYRIGHT = Copyright © 2023 tech.sumato. All rights reserved.
+PRODUCT_COPYRIGHT = Copyright © 2026 com.example. All rights reserved.

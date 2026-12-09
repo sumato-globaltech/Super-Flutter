@@ -10,5 +10,4 @@ class AssetsName {
   static const String pngFileUpload = 'assets/img/file-upload.png';
   static const String svgWorkOrder = 'assets/svg/work_order.svg';
   static const String svgResume = 'assets/svg/resume.svg';
-  static const String pngSumato = 'assets/img/sumato.png';
 }

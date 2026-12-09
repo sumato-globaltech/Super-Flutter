@@ -16,7 +16,7 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace = "tech.sumato.agrierp"
+    namespace = "com.example.super_flutter"
     compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
@@ -27,7 +27,7 @@ android {
 
 
     defaultConfig {
-        applicationId = "tech.sumato.agrierp"
+        applicationId = "com.example.super_flutter"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
@@ -62,17 +62,17 @@ android {
         create("production") {
             dimension = "default"
             applicationIdSuffix = ""
-            manifestPlaceholders["appName"] = "Kheti Manu"
+            manifestPlaceholders["appName"] = "Super Flutter"
         }
         create("staging") {
             dimension = "default"
             applicationIdSuffix = ".stg"
-            manifestPlaceholders["appName"] = "[STG] Kheti Manu"
+            manifestPlaceholders["appName"] = "[STG] Super Flutter"
         }
         create("development") {
             dimension = "default"
             applicationIdSuffix = ".dev"
-            manifestPlaceholders["appName"] = "[DEV] Kheti Manu"
+            manifestPlaceholders["appName"] = "[DEV] Super Flutter"
         }
     }
 
@@ -98,7 +98,8 @@ kotlin {
     }
 }
 
-// Only the production package is registered in Firebase.
+// Firebase is optional: add google-services.json to android/app/src/<flavor>/
+// (e.g. with `flutterfire configure`) to turn it on.
 googleServices {
     missingGoogleServicesStrategy = MissingGoogleServicesStrategy.WARN
 }

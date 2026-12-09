@@ -21,13 +21,8 @@ import 'package:super_flutter/core/service/push_messaging.dart';
 import 'package:super_flutter/core/service/push_service.dart';
 import 'package:super_flutter/core/ui/widgets/confirm_sheet.dart';
 import 'package:super_flutter/features/auth/session/bloc/auth_cubit.dart';
-import 'package:super_flutter/features/geo_map/presentation/geo_map/bloc/geo_map_bloc.dart';
-import 'package:super_flutter/features/geo_map/presentation/geo_map/bloc/geo_map_event.dart';
 // sf:app-bloc-imports:begin
-import 'package:super_flutter/features/super_awesome/presentation/super_awesome/bloc/super_awesome_bloc.dart';
-
 // sf:app-bloc-imports:end
-import 'package:super_flutter/firebase_options.dart';
 
 import '../core/di/injection.dart';
 import '../core/localization/app_localizations.dart';
@@ -39,12 +34,13 @@ Future<void> bootstrap(AppConfig config) async {
       WidgetsFlutterBinding.ensureInitialized();
       await configureDependencies(config);
       getIt.get<AppErrorHandler>().initialize();
-      // Only the production package is registered in Firebase.
+      // Firebase starts only when the platform config is present
+      // (google-services.json / GoogleService-Info.plist). Run
+      // `flutterfire configure` to add one; until then push and remote
+      // config stay off.
       if (config.isProduction) {
         try {
-          await Firebase.initializeApp(
-            options: DefaultFirebaseOptions.currentPlatform,
-          );
+          await Firebase.initializeApp();
         } catch (error, stack) {
           getIt.get<ErrorReporter>().report(
             error,
@@ -155,8 +151,6 @@ class _AppState extends State<App> {
       providers: [
         BlocProvider<AuthCubit>.value(value: getIt.get<AuthCubit>()),
         // sf:app-blocs:begin
-        // BlocProvider(create: (_) => getIt.get<GeoMapBloc>()),
-        BlocProvider(create: (_) => getIt<GeoMapBloc>()..add(const GeoMapStarted())),
         // sf:app-blocs:end
       ],
       child: MaterialApp.router(

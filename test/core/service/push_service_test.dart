@@ -8,7 +8,7 @@ import 'package:super_flutter/core/logging/app_logger.dart';
 import 'package:super_flutter/core/service/device_info_service.dart';
 import 'package:super_flutter/core/service/push_messaging.dart';
 import 'package:super_flutter/core/service/push_service.dart';
-import 'package:super_flutter/data/communication/sources/remote/communication_remote_data_source.dart';
+import 'package:super_flutter/core/service/device_registration_api.dart';
 import 'package:super_flutter/domain/auth/entities/user.dart';
 import 'package:super_flutter/domain/auth/repositories/auth_repository.dart';
 import 'package:super_flutter/domain/auth/use_cases/logout.dart';
@@ -19,7 +19,7 @@ class _Messaging extends Mock implements PushMessaging {}
 
 class _Auth extends MockCubit<AuthState> implements AuthCubit {}
 
-class _Source extends Mock implements CommunicationRemoteDataSource {}
+class _Source extends Mock implements DeviceRegistrationApi {}
 
 class _DeviceInfo extends Mock implements DeviceInfoService {}
 

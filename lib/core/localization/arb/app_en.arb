@@ -1,9 +1,9 @@
 {
   "@@locale": "en",
-
-  "appTitle": "Kheti Manu",
-  "@appTitle": { "description": "Application name shown in the task switcher" },
-
+  "appTitle": "Super Flutter",
+  "@appTitle": {
+    "description": "Application name shown in the task switcher"
+  },
   "signIn": "Sign in",
   "signOut": "Sign out",
   "createAccount": "Create an account",
@@ -13,46 +13,19 @@
   "confirmPassword": "Confirm password",
   "signInToContinue": "Sign in to continue",
   "alreadyHaveAccount": "I already have an account",
-
   "home": "Home",
-  "products": "Products",
   "profile": "Profile",
   "search": "Search products",
-  "categories": "Categories",
-  "featured": "Featured",
   "seeAll": "See all",
   "browse": "Browse",
-
-  "greetingMorning": "Good morning",
-  "greetingAfternoon": "Good afternoon",
-  "greetingEvening": "Good evening",
-
-  "inStockCount": "{count, plural, =0{Sold out} =1{1 in stock} other{{count} in stock}}",
-  "@inStockCount": {
-    "description": "Stock level for a product",
-    "placeholders": { "count": { "type": "int" } }
-  },
-
-  "percentOff": "{percent}% off",
-  "@percentOff": {
-    "placeholders": { "percent": { "type": "String" } }
-  },
-
-  "market": "Market",
-  "farms": "Farms",
-  "schemes": "Schemes",
-  "shipments": "Shipments",
   "production": "Production",
-  "helpDesk": "Help desk",
   "crops": "Crops",
-  "notices": "Notices",
-  "manageNotices": "Manage notices",
-  "manageAlerts": "Manage alerts",
   "comingSoon": "Coming soon",
   "comingSoonMessage": "This section is being built and will be available soon.",
   "more": "More",
-  "@more": { "description": "Bottom bar tab that lists the destinations that do not fit" },
-
+  "@more": {
+    "description": "Bottom bar tab that lists the destinations that do not fit"
+  },
   "done": "Done",
   "imageUnavailable": "Image unavailable",
   "confirm": "Confirm",
@@ -60,26 +33,30 @@
   "copy": "Copy",
   "copied": "Copied",
   "readMore": "more",
-  "@readMore": { "description": "Link after a shortened text that opens the full text" },
+  "@readMore": {
+    "description": "Link after a shortened text that opens the full text"
+  },
   "uiGallery": "UI gallery",
-  "@uiGallery": { "description": "Developer screen that shows the shared widgets" },
-
+  "@uiGallery": {
+    "description": "Developer screen that shows the shared widgets"
+  },
   "tryAgain": "Try again",
   "goHome": "Go home",
   "clearFilters": "Clear filters",
   "noMatches": "No matches",
-  "noProducts": "No products yet",
   "showingSavedData": "{message} Showing saved data.",
   "@showingSavedData": {
-    "placeholders": { "message": { "type": "String" } }
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
   },
-
   "errorNoConnection": "No internet connection.",
   "errorTimeout": "The request took too long. Please try again.",
   "errorServer": "Something went wrong on our side.",
   "errorSessionExpired": "Your session has expired. Please sign in again.",
   "errorUnknown": "Something went wrong. Please try again.",
-
   "loginWithEmail": "Email",
   "loginWithPhone": "Phone",
   "loginPhone": "Mobile number *",
@@ -93,1129 +70,123 @@
   "loginOtpSentTo": "We sent a code to {phone}",
   "@loginOtpSentTo": {
     "description": "Shown above the code input",
-    "placeholders": { "phone": { "type": "String" } }
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
   },
   "loginOtpExpiresIn": "Code expires in {time}",
   "@loginOtpExpiresIn": {
     "description": "Countdown of the sent code, as m:ss",
-    "placeholders": { "time": { "type": "String" } }
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
   },
   "loginOtpExpired": "The code has expired",
   "loginOtpResend": "Resend OTP",
   "loginOtpChangeNumber": "Change number",
-
   "authChangePasswordTitle": "Change password",
-  "@authChangePasswordTitle": { "description": "App bar title of the change_password screen" },
-
+  "@authChangePasswordTitle": {
+    "description": "App bar title of the change_password screen"
+  },
   "fieldEnter": "Enter {field}",
-  "@fieldEnter": { "description": "Hint of a text input", "placeholders": { "field": { "type": "String" } } },
-
+  "@fieldEnter": {
+    "description": "Hint of a text input",
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
   "fieldSelect": "Select {field}",
-  "@fieldSelect": { "description": "Hint of a date or dropdown input, and a date picker's title", "placeholders": { "field": { "type": "String" } } },
-
+  "@fieldSelect": {
+    "description": "Hint of a date or dropdown input, and a date picker's title",
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
   "fieldChoose": "Choose {field}",
-  "@fieldChoose": { "description": "Hint of a file input", "placeholders": { "field": { "type": "String" } } },
-
+  "@fieldChoose": {
+    "description": "Hint of a file input",
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
   "fieldRequired": "{field} is required",
-  "@fieldRequired": { "description": "Shown under an empty required input", "placeholders": { "field": { "type": "String" } } },
-
+  "@fieldRequired": {
+    "description": "Shown under an empty required input",
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
   "fieldInvalidNumber": "Enter a valid number",
-  "@fieldInvalidNumber": { "description": "Shown under a number input that is not a number" },
-
+  "@fieldInvalidNumber": {
+    "description": "Shown under a number input that is not a number"
+  },
   "loading": "Loading...",
-  "@loading": { "description": "Shown while a list loads" },
-
+  "@loading": {
+    "description": "Shown while a list loads"
+  },
   "formSubmit": "Submit",
-  "@formSubmit": { "description": "Submit button of a form" },
-
+  "@formSubmit": {
+    "description": "Submit button of a form"
+  },
   "authChangePasswordCurrentPassword": "Current password",
-  "@authChangePasswordCurrentPassword": { "description": "Label of the current_password input" },
-
+  "@authChangePasswordCurrentPassword": {
+    "description": "Label of the current_password input"
+  },
   "authChangePasswordPassword": "New password",
-  "@authChangePasswordPassword": { "description": "Label of the password input" },
-
+  "@authChangePasswordPassword": {
+    "description": "Label of the password input"
+  },
   "authChangePasswordPasswordConfirmation": "Confirm new password",
-  "@authChangePasswordPasswordConfirmation": { "description": "Label of the password_confirmation input" },
-
+  "@authChangePasswordPasswordConfirmation": {
+    "description": "Label of the password_confirmation input"
+  },
   "authChangePasswordDone": "Password changed. Other devices have been signed out.",
-  "@authChangePasswordDone": { "description": "Shown when the change password form was sent" },
-
+  "@authChangePasswordDone": {
+    "description": "Shown when the change password form was sent"
+  },
   "authChangePasswordRequired": "Set a new password to continue.",
-  "@authChangePasswordRequired": { "description": "Shown on the change password screen when the account must change it" },
-
+  "@authChangePasswordRequired": {
+    "description": "Shown on the change password screen when the account must change it"
+  },
   "signOutAllDevices": "Sign out of all devices",
   "signOutConfirmTitle": "Sign out?",
   "signOutConfirmMessage": "You will need to sign in again on this device.",
   "signOutAllConfirmTitle": "Sign out of all devices?",
   "signOutAllConfirmMessage": "Every device signed in to your account, this one included, will need to sign in again.",
-
-  "homeAlerts": "Alerts today",
-  "homeNotices": "Latest notices",
-  "homeStatewide": "Statewide",
-  "homeNothingNew": "Nothing new today",
-  "homeNothingNewMessage": "Pull down to check again.",
-  "homeQuickActions": "Quick actions",
-  "homePromoAssistantTitle": "Ask the AI farming assistant",
-  "homePromoAssistantSubtitle": "Get instant answers on crops, pests and weather.",
-  "homePromoAssistantCta": "Ask now",
-  "homePromoDetectorTitle": "Check your crop's health",
-  "homePromoDetectorSubtitle": "Snap a photo to spot diseases early.",
-  "homePromoDetectorCta": "Scan a crop",
-  "homePromoSchemesTitle": "Find government schemes",
-  "homePromoSchemesSubtitle": "See subsidies and benefits you qualify for.",
-  "homePromoSchemesCta": "Explore schemes",
-  "homePromoMarketTitle": "Today's market prices",
-  "homePromoMarketSubtitle": "Track mandi rates before you sell.",
-  "homePromoMarketCta": "View prices",
-
-  "noticesTitle": "Notices",
-  "@noticesTitle": { "description": "App bar title of the all-notices list screen" },
-
-  "noticesEmpty": "No notices yet",
-  "@noticesEmpty": { "description": "Empty state title when there are no notices" },
-
-  "noticesEmptyMessage": "Pull down to check again.",
-  "@noticesEmptyMessage": { "description": "Empty state message below the notices empty title" },
-
-  "alertsTitle": "Alerts",
-  "@alertsTitle": { "description": "App bar title of the all-alerts list screen" },
-
-  "alertsEmpty": "No alerts",
-  "@alertsEmpty": { "description": "Empty state title when there are no alerts" },
-
-  "alertsEmptyMessage": "Pull down to check again.",
-  "@alertsEmptyMessage": { "description": "Empty state message below the alerts empty title" },
-
-  "noticeDetailTitle": "Notice",
-  "@noticeDetailTitle": { "description": "App bar title of the notice detail screen" },
-
-  "noticeDetailFieldTitle": "Title",
-  "@noticeDetailFieldTitle": { "description": "Label for the notice title field" },
-
-  "noticeDetailFieldCategory": "Category",
-  "@noticeDetailFieldCategory": { "description": "Label for the notice category field" },
-
-  "noticeDetailFieldPriority": "Priority",
-  "@noticeDetailFieldPriority": { "description": "Label for the notice priority field" },
-
-  "noticeDetailFieldPublishedAt": "Published",
-  "@noticeDetailFieldPublishedAt": { "description": "Label for the notice published date field" },
-
-  "noticeDetailFieldExpiresAt": "Expires",
-  "@noticeDetailFieldExpiresAt": { "description": "Label for the notice expiry date field" },
-
-  "noticeDetailFieldBody": "Content",
-  "@noticeDetailFieldBody": { "description": "Label for the notice body content section" },
-
-  "homeViewAllNotices": "View all",
-  "@homeViewAllNotices": { "description": "Link text to open the all notices screen from the home" },
-
-  "homeViewAllAlerts": "View all",
-  "@homeViewAllAlerts": { "description": "Link text to open the all alerts screen from the home" },
-
-  "marketSummaryTitle": "Price Overview",
-  "@marketSummaryTitle": { "description": "Title of the market prices overview card" },
-
-  "marketReportingToday": "{count, plural, =1{1 market reporting today} other{{count} markets reporting today}}",
-  "@marketReportingToday": {
-    "description": "Number of markets that reported prices today",
-    "placeholders": { "count": { "type": "int" } }
-  },
-
-  "marketCropsTracked": "{count, plural, =1{1 crop tracked} other{{count} crops tracked}}",
-  "@marketCropsTracked": {
-    "description": "Number of crops tracked in the market summary",
-    "placeholders": { "count": { "type": "int" } }
-  },
-
-  "marketFilterAll": "All",
-  "@marketFilterAll": { "description": "Tab or filter chip for all markets" },
-
-  "marketFilterFavourites": "Favourites",
-  "@marketFilterFavourites": { "description": "Tab or filter chip for favourite markets" },
-
-  "marketEmpty": "No markets found",
-  "@marketEmpty": { "description": "Empty state title when no markets exist" },
-
-  "marketEmptyMessage": "Pull down to check again.",
-  "@marketEmptyMessage": { "description": "Empty state message when no markets exist" },
-
-  "marketFavouritesEmpty": "No favourite markets yet",
-  "@marketFavouritesEmpty": { "description": "Empty state title for favourites list" },
-
-  "marketFavouritesEmptyMessage": "Tap the star icon on any market to add it to your favourites.",
-  "@marketFavouritesEmptyMessage": { "description": "Empty state message for favourites list" },
-
-  "marketSignInForFavourites": "Sign in to save favourite markets",
-  "@marketSignInForFavourites": { "description": "Prompt when guest tries to view favourites" },
-
-  "marketPriceHistoryTitle": "Price History",
-  "@marketPriceHistoryTitle": { "description": "Title of the price history screen" },
-
-  "marketPriceHistoryEmpty": "No price records",
-  "@marketPriceHistoryEmpty": { "description": "Empty state title when a market has no price records" },
-
-  "marketPriceHistoryEmptyMessage": "No price history has been recorded for this market yet.",
-  "@marketPriceHistoryEmptyMessage": { "description": "Empty state message when a market has no price records" },
-
-  "marketFieldAddress": "Address",
-  "@marketFieldAddress": { "description": "Label for market address" },
-
-  "marketFieldType": "Type",
-  "@marketFieldType": { "description": "Label for market type" },
-
-  "marketFieldDistrict": "District",
-  "@marketFieldDistrict": { "description": "Label for market district" },
-
-  "marketFieldFacilities": "Facilities",
-  "@marketFieldFacilities": { "description": "Label for market facilities" },
-
-  "marketFieldLocation": "Location",
-  "@marketFieldLocation": { "description": "Label for market GPS location" },
-
-  "marketPriceRange": "Min ₹{min} · Max ₹{max}",
-  "@marketPriceRange": {
-    "description": "Price range min to max",
-    "placeholders": { "min": { "type": "String" }, "max": { "type": "String" } }
-  },
-
-  "marketPricePerUnit": "₹{price} / {unit}",
-  "@marketPricePerUnit": {
-    "description": "Modal price per unit",
-    "placeholders": { "price": { "type": "String" }, "unit": { "type": "String" } }
-  },
-
-  "searchCrops": "Search crops...",
   "all": "All",
-  "cropRecommendations": "Crop Recommendations",
-  "cropRecommendationsSubtitle": "Find the best crops for your district and season",
-  "noCropsFound": "No crops found",
   "tryAdjustingFilters": "Try adjusting your search or filter options",
-  "cropDurationDays": "{count, plural, =1{1 day} other{{count} days}}",
-  "@cropDurationDays": {
-    "description": "Duration of crop growth cycle in days",
-    "placeholders": { "count": { "type": "int" } }
-  },
-  "cropDetails": "Crop Details",
-  "cropAdvisory": "Advisory",
-  "cropFertilizers": "Fertilizers",
-  "cropCalendar": "Calendar",
-  "cropVarieties": "Varieties",
-  "cropPrices": "Prices",
-  "localName": "Local name",
-  "noAdvisoryAvailable": "No advisory available",
-  "noAdvisorySubtitle": "Advisory information for this crop is not available yet",
-  "advisorySeason": "Season",
-  "sowingWindow": "Sowing window",
-  "harvestWindow": "Harvest window",
-  "temperatureRange": "Temperature",
-  "rainfallRequirement": "Rainfall",
-  "soilTypes": "Soil types",
-  "soilPh": "Soil pH",
-  "soilDrainage": "Drainage",
-  "sowingMethod": "Sowing method",
-  "seedRate": "Seed rate",
-  "plantSpacing": "Spacing",
-  "landPreparation": "Land preparation",
-  "weedManagement": "Weed management",
-  "advisoryPractice": "Practice",
-  "noFertilizersAvailable": "No fertilizer recommendations",
-  "noFertilizersSubtitle": "Fertilizer schedules for this crop are not available yet",
-  "fertilizerGroup": "Fertilizer Schedule",
-  "cropCalendarSchedule": "Calendar Schedule",
-  "cropCalendarActiveMessage": "Follow the monthly crop advisory and practices for optimal yield.",
-  "noVarietiesFound": "No varieties recorded",
-  "noVarietiesSubtitle": "Varieties for this crop have not been documented yet",
-  "varietyName": "Variety name",
   "duration": "Duration",
-  "expectedYield": "Expected yield",
-  "noPricesReported": "No market prices reported",
-  "noPricesReportedSubtitle": "No recent market prices have been recorded for this crop",
-  "reportingDate": "Reporting date",
-  "priceRange": "Price range",
-  "recommendationParameters": "Recommendation Parameters",
-  "district": "District",
-  "sowingMonth": "Sowing month",
-  "areaHectares": "Area (ha)",
-  "getRecommendations": "Get Recommendations",
-  "noRecommendationsFound": "No recommendations found",
-  "tryDifferentMonthOrDistrict": "Try selecting a different district or sowing month",
-  "recommendedCropsList": "Recommended Crops",
-  "suitability": "Suitability",
-
-  "activeFarms": "Active",
-  "archivedFarms": "Archived",
-  "noFarmsFound": "No farms found",
-  "noArchivedFarmsFound": "No archived farms found",
-  "addFarmPrompt": "Tap the button below to add your first farm.",
   "archived": "Archived",
   "active": "Active",
-  "addFarm": "Add Farm",
-  "editFarm": "Edit Farm",
-  "farmName": "Farm Name",
-  "village": "Village",
-  "soilType": "Soil Type",
-  "irrigationMethod": "Irrigation Method",
-  "landOwnership": "Land Ownership",
   "latitude": "Latitude",
   "longitude": "Longitude",
-  "invalidArea": "Please enter a valid area in hectares (greater than 0)",
-  "createFarm": "Create Farm",
-  "updateFarm": "Update Farm",
-  "farmCreated": "Farm added successfully",
-  "farmUpdated": "Farm updated successfully",
-  "farmDeleted": "Farm deleted successfully",
-  "farmDetails": "Farm Details",
-  "deleteFarmConfirmTitle": "Delete Farm?",
-  "deleteFarmConfirmMessage": "Are you sure you want to delete this farm? This action cannot be undone.",
-  "noCropsOnFarm": "No crops recorded",
-  "addCropPrompt": "Add crops to track growth, season, and yields.",
-  "addCrop": "Add Crop",
-  "cropName": "Crop Name",
-  "season": "Season",
-  "sownOn": "Sown on",
-  "expectedHarvest": "Expected harvest",
-  "income": "Income",
-  "expense": "Expense",
-  "netProfit": "Net Profit",
-  "financeSummary": "Finance Summary",
-  "noTransactionsFound": "No transactions found",
-  "addTransactionPrompt": "Add income or expense transactions to track farm finances.",
-  "addTransaction": "Add Transaction",
-  "transactionAmount": "Amount (₹)",
-  "transactionCategory": "Category",
-  "transactionDate": "Date",
-  "transactionDescription": "Description",
-  "transactionInvalidAmount": "Enter an amount greater than 0",
-  "transactionAdded": "Transaction added",
-  "farmCropCrop": "Crop",
-  "farmCropStatus": "Status",
-  "farmCropSownOn": "Sown on",
-  "farmCropAdded": "Crop added",
-  "noPhotosFound": "No photos uploaded",
-  "noPhotosSubtitle": "Upload photos to monitor your farm progress.",
-  "uploadPhoto": "Upload Photo",
   "archive": "Archive",
   "unarchive": "Unarchive",
   "delete": "Delete",
-  "transactions": "Transactions",
   "photos": "Photos",
   "add": "Add",
   "location": "Location",
   "address": "Address",
-  "devices": "Devices",
-  "deviceDetail": "Device Detail",
-  "soilSensorAccount": "Soil Sensor Account",
-  "soilSensorAccountLinked": "Linked",
-  "soilSensorAccountNotLinked": "Not Linked",
-  "linkAccount": "Link Account",
-  "unlinkAccount": "Unlink Account",
-  "syncDevices": "Sync Devices",
-  "syncing": "Syncing...",
-  "syncQueued": "Sync queued successfully",
-  "noDevicesFound": "No IoT devices found",
-  "noDevicesFoundDesc": "Connect a soil sensor account or register devices to see sensor readings.",
-  "deviceOnline": "Online",
-  "deviceOffline": "Offline",
-  "sensors": "Sensors",
-  "readings": "Readings",
-  "noReadingsFound": "No readings recorded for this period.",
-  "serialNumber": "Serial Number",
-  "hardwareModel": "Hardware Model",
-  "batteryLevel": "Battery Level",
-  "lastSync": "Last Sync",
-  "lastReading": "Last Reading",
-  "days7": "7 Days",
-  "days14": "14 Days",
-  "days30": "30 Days",
-  "unlinkConfirmTitle": "Unlink Soil Sensor Account?",
-  "unlinkConfirmMessage": "Are you sure you want to unlink your soil sensor account? IoT readings will no longer sync automatically.",
-  "soilSensUsername": "SoilSens Username",
-  "soilSensPassword": "Password",
   "status": "Status",
-
-  "farmAddFarmTitle": "Add Farm",
-  "@farmAddFarmTitle": { "description": "App bar title of the add_farm screen" },
-
-  "farmEditFarmTitle": "Edit Farm",
-  "@farmEditFarmTitle": { "description": "App bar title of the edit_farm screen" },
-
-  "farmAddFarmName": "Farm Name",
-  "@farmAddFarmName": { "description": "Label of the name input" },
-
-  "farmAddFarmAreaHa": "Area (ha)",
-  "@farmAddFarmAreaHa": { "description": "Label of the area_ha input" },
-
-  "farmAddFarmBlockId": "Block",
-  "@farmAddFarmBlockId": { "description": "Label of the block_id input" },
-
-  "farmAddFarmVillage": "Village",
-  "@farmAddFarmVillage": { "description": "Label of the village input" },
-
-  "farmAddFarmAddress": "Address",
-  "@farmAddFarmAddress": { "description": "Label of the address input" },
-
-  "farmAddFarmSoilType": "Soil Type",
-  "@farmAddFarmSoilType": { "description": "Label of the soil_type input" },
-
-  "farmAddFarmIrrigationType": "Irrigation Method",
-  "@farmAddFarmIrrigationType": { "description": "Label of the irrigation_type input" },
-
-  "farmAddFarmOwnership": "Land Ownership",
-  "@farmAddFarmOwnership": { "description": "Label of the ownership input" },
-
-  "farmAddFarmLatitude": "Latitude",
-  "@farmAddFarmLatitude": { "description": "Label of the latitude input" },
-
-  "farmAddFarmLongitude": "Longitude",
-  "@farmAddFarmLongitude": { "description": "Label of the longitude input" },
-
-  "farmAddFarmDone": "Farm created.",
-  "@farmAddFarmDone": { "description": "Shown when the farm form was sent" },
-
-  "farmEditFarmName": "Farm Name",
-  "@farmEditFarmName": { "description": "Label of the name input" },
-
-  "farmEditFarmAreaHa": "Area (ha)",
-  "@farmEditFarmAreaHa": { "description": "Label of the area_ha input" },
-
-  "farmEditFarmBlockId": "Block",
-  "@farmEditFarmBlockId": { "description": "Label of the block_id input" },
-
-  "farmEditFarmVillage": "Village",
-  "@farmEditFarmVillage": { "description": "Label of the village input" },
-
-  "farmEditFarmAddress": "Address",
-  "@farmEditFarmAddress": { "description": "Label of the address input" },
-
-  "farmEditFarmSoilType": "Soil Type",
-  "@farmEditFarmSoilType": { "description": "Label of the soil_type input" },
-
-  "farmEditFarmIrrigationType": "Irrigation Method",
-  "@farmEditFarmIrrigationType": { "description": "Label of the irrigation_type input" },
-
-  "farmEditFarmOwnership": "Land Ownership",
-  "@farmEditFarmOwnership": { "description": "Label of the ownership input" },
-
-  "farmEditFarmLatitude": "Latitude",
-  "@farmEditFarmLatitude": { "description": "Label of the latitude input" },
-
-  "farmEditFarmLongitude": "Longitude",
-  "@farmEditFarmLongitude": { "description": "Label of the longitude input" },
-
-  "farmEditFarmDone": "Farm Detail updated.",
-  "@farmEditFarmDone": { "description": "Shown when the farm detail form was sent" },
-
-  "shipmentsTitle": "Shipments",
-  "@shipmentsTitle": { "description": "App bar title of the shipments screen" },
-
-  "shipmentsList": "Shipments",
-  "@shipmentsList": { "description": "Title of the ShipmentModel list" },
-
-  "shipmentsEmpty": "No shipments yet",
-  "@shipmentsEmpty": { "description": "Shown when there is no ShipmentModel" },
-
-  "shipmentsNumber": "Number",
-  "@shipmentsNumber": { "description": "Label of the number row" },
-
-  "shipmentsRequestedAt": "Requested At",
-  "@shipmentsRequestedAt": { "description": "Label of the requestedAt row" },
-
-  "shipmentsAcceptedAt": "Accepted At",
-  "@shipmentsAcceptedAt": { "description": "Label of the acceptedAt row" },
-
-  "shipmentsRejectedAt": "Rejected At",
-  "@shipmentsRejectedAt": { "description": "Label of the rejectedAt row" },
-
-  "shipmentsShipmentDetailTitle": "Shipment",
-  "@shipmentsShipmentDetailTitle": { "description": "App bar title of the shipment_detail screen" },
-
   "valueYes": "Yes",
-  "@valueYes": { "description": "A true value" },
-
+  "@valueYes": {
+    "description": "A true value"
+  },
   "valueNo": "No",
-  "@valueNo": { "description": "A false value" },
-
-  "shipmentsShipmentDetailDetails": "Shipment Details",
-  "@shipmentsShipmentDetailDetails": { "description": "Title of the ShipmentModel card" },
-
-  "shipmentsShipmentDetailId": "Id",
-  "@shipmentsShipmentDetailId": { "description": "Label of the id row" },
-
-  "shipmentsShipmentDetailNumber": "Shipment",
-  "@shipmentsShipmentDetailNumber": { "description": "Label of the number row" },
-
-  "shipmentsShipmentDetailRejectReason": "Reject reason",
-  "@shipmentsShipmentDetailRejectReason": { "description": "Label of the rejectReason row" },
-
-  "shipmentsShipmentDetailRequestedAt": "Requested on",
-  "@shipmentsShipmentDetailRequestedAt": { "description": "Label of the requestedAt row" },
-
-  "shipmentsShipmentDetailAcceptedAt": "Accepted on",
-  "@shipmentsShipmentDetailAcceptedAt": { "description": "Label of the acceptedAt row" },
-
-  "shipmentsShipmentDetailRejectedAt": "Rejected on",
-  "@shipmentsShipmentDetailRejectedAt": { "description": "Label of the rejectedAt row" },
-
-  "shipmentsShipmentDetailPickedUpAt": "Picked up on",
-  "@shipmentsShipmentDetailPickedUpAt": { "description": "Label of the pickedUpAt row" },
-
-  "shipmentsShipmentDetailReachedAt": "Reached on",
-  "@shipmentsShipmentDetailReachedAt": { "description": "Label of the reachedAt row" },
-
-  "shipmentsShipmentDetailReceivedAt": "Received on",
-  "@shipmentsShipmentDetailReceivedAt": { "description": "Label of the receivedAt row" },
-
-  "shipmentsShipmentDetailStatus": "Status",
-  "@shipmentsShipmentDetailStatus": { "description": "Title of the status card" },
-
-  "shipmentsShipmentDetailStatusValue": "Code",
-  "@shipmentsShipmentDetailStatusValue": { "description": "Label of the status.value row" },
-
-  "shipmentsShipmentDetailStatusLabel": "Status",
-  "@shipmentsShipmentDetailStatusLabel": { "description": "Label of the status.label row" },
-
-  "shipmentsShipmentDetailFarmer": "Farmer",
-  "@shipmentsShipmentDetailFarmer": { "description": "Title of the farmer card" },
-
-  "shipmentsShipmentDetailFarmerId": "Id",
-  "@shipmentsShipmentDetailFarmerId": { "description": "Label of the farmer.id row" },
-
-  "shipmentsShipmentDetailFarmerCode": "Code",
-  "@shipmentsShipmentDetailFarmerCode": { "description": "Label of the farmer.code row" },
-
-  "shipmentsShipmentDetailFarmerName": "Name",
-  "@shipmentsShipmentDetailFarmerName": { "description": "Label of the farmer.name row" },
-
-  "shipmentsShipmentDetailVendor": "Vendor",
-  "@shipmentsShipmentDetailVendor": { "description": "Title of the vendor card" },
-
-  "shipmentsShipmentDetailVendorId": "Id",
-  "@shipmentsShipmentDetailVendorId": { "description": "Label of the vendor.id row" },
-
-  "shipmentsShipmentDetailVendorCode": "Vendor code",
-  "@shipmentsShipmentDetailVendorCode": { "description": "Label of the vendor.code row" },
-
-  "shipmentsShipmentDetailVendorName": "Vendor",
-  "@shipmentsShipmentDetailVendorName": { "description": "Label of the vendor.name row" },
-
-  "shipmentsShipmentDetailPickup": "Pickup",
-  "@shipmentsShipmentDetailPickup": { "description": "Title of the pickup card" },
-
-  "shipmentsShipmentDetailPickupAddress": "Pickup address",
-  "@shipmentsShipmentDetailPickupAddress": { "description": "Label of the pickup.address row" },
-
-  "shipmentsShipmentDetailPickupPreferredOn": "Preferred pickup",
-  "@shipmentsShipmentDetailPickupPreferredOn": { "description": "Label of the pickup.preferredOn row" },
-
-  "shipmentsShipmentDetailPickupLate": "Picked up late",
-  "@shipmentsShipmentDetailPickupLate": { "description": "Label of the pickup.late row" },
-
-  "shipmentsShipmentDetailVehicle": "Vehicle",
-  "@shipmentsShipmentDetailVehicle": { "description": "Title of the vehicle card" },
-
-  "shipmentsShipmentDetailVehicleId": "Id",
-  "@shipmentsShipmentDetailVehicleId": { "description": "Label of the vehicle.id row" },
-
-  "shipmentsShipmentDetailVehicleRegistrationNumber": "Registration number",
-  "@shipmentsShipmentDetailVehicleRegistrationNumber": { "description": "Label of the vehicle.registrationNumber row" },
-
-  "shipmentsShipmentDetailDriver": "Driver",
-  "@shipmentsShipmentDetailDriver": { "description": "Title of the driver card" },
-
-  "shipmentsShipmentDetailDriverId": "Id",
-  "@shipmentsShipmentDetailDriverId": { "description": "Label of the driver.id row" },
-
-  "shipmentsShipmentDetailDriverCode": "Driver code",
-  "@shipmentsShipmentDetailDriverCode": { "description": "Label of the driver.code row" },
-
-  "shipmentsShipmentDetailDriverName": "Driver",
-  "@shipmentsShipmentDetailDriverName": { "description": "Label of the driver.name row" },
-
-  "shipmentsShipmentDetailDriverPhone": "Phone",
-  "@shipmentsShipmentDetailDriverPhone": { "description": "Label of the driver.phone row" },
-
-  "shipmentsRequestShipmentTitle": "Request Shipment",
-  "@shipmentsRequestShipmentTitle": { "description": "App bar title of the request_shipment screen" },
-  "shipmentsActive": "Active",
-  "shipmentsHistory": "History",
-  "shipmentsRequest": "Request",
-  "shipmentsStatus": "Status",
-  "shipmentsVendor": "Vendor",
-  "shipmentsPickupOn": "Pickup on",
-  "shipmentsItems": "Items",
-  "shipmentsActiveEmpty": "No active shipments",
-  "shipmentsHistoryEmpty": "No past shipments",
-
-  "shipmentsShipmentDetailCancelledAt": "Cancelled on",
-  "@shipmentsShipmentDetailCancelledAt": { "description": "Label of the cancelledAt row" },
-
-  "shipmentsShipmentDetailCancelReason": "Cancel reason",
-  "@shipmentsShipmentDetailCancelReason": { "description": "Label of the cancelReason row" },
-
-  "shipmentsShipmentDetailNotes": "Notes",
-  "@shipmentsShipmentDetailNotes": { "description": "Label of the notes row" },
-  "shipmentsPicked": "Picked",
-  "shipmentsReceived": "Received",
-  "shipmentsVehicleType": "Vehicle type",
-  "shipmentsCancel": "Cancel shipment",
-  "shipmentsCancelTitle": "Cancel this shipment?",
-  "shipmentsCancelMessage": "The vendor will be told it is cancelled.",
-  "shipmentsCancelReason": "Reason",
-  "shipmentsCancelled": "Shipment cancelled",
-  "shipmentsPickupDistrict": "Pickup district",
-  "shipmentsPickupAddress": "Pickup address",
-  "shipmentsNotes": "Notes",
-  "shipmentsItem": "Item",
-  "shipmentsCrop": "Crop",
-  "shipmentsQuantity": "Quantity",
-  "shipmentsUnit": "Unit",
-  "shipmentsAddItem": "Add item",
-  "shipmentsRemoveItem": "Remove item",
-  "shipmentsInvalidQuantity": "Enter a quantity greater than 0",
-  "shipmentsSend": "Send request",
-  "shipmentsRequested": "Shipment sent to the vendor",
-  "shipmentsFarmer": "Farmer",
-  "shipmentsReason": "Reason",
-  "shipmentsAccept": "Accept",
-  "shipmentsAcceptTitle": "Accept this shipment?",
-  "shipmentsAccepted": "Shipment accepted",
-  "shipmentsAssignMessage": "Choose the vehicle and driver who will pick it up.",
-  "shipmentsOnTrip": "On a trip",
-  "shipmentsReject": "Reject",
-  "shipmentsRejectTitle": "Reject this shipment?",
-  "shipmentsRejectMessage": "The farmer will see your reason.",
-  "shipmentsRejected": "Shipment rejected",
-  "shipmentsReassign": "Reassign",
-  "shipmentsReassignTitle": "Change vehicle or driver",
-  "shipmentsReassigned": "Vehicle and driver updated",
-  "shipmentsReceive": "Receive",
-  "shipmentsReceiveTitle": "Record what you received",
-  "shipmentsReceiveMessage": "Enter the quantity received for each item.",
-  "shipmentsReweigh": "Re-weigh",
-  "shipmentsReweighTitle": "Re-weigh an item",
-  "shipmentsReweighMessage": "Correct the received quantity of one item.",
-  "shipmentsReweighed": "Re-weighed quantity saved",
-  "shipmentsInvalidWeighed": "Enter 0 or more",
-  "shipmentsSold": "Sold",
-  "shipmentsSave": "Save",
-  "shipmentsRecordPicked": "Record picked",
-  "shipmentsRecordPickedTitle": "Record picked quantities",
-  "shipmentsRecordPickedMessage": "Enter what you loaded for each item.",
-  "shipmentsPickedSaved": "Picked quantities saved",
-  "shipmentsConfirmPickup": "Confirm pickup",
-  "shipmentsPickupTitle": "Confirm the pickup",
-  "shipmentsPickupMessage": "Check the picked quantity of each item. The shipment will be on its way.",
-  "shipmentsPickedUp": "Pickup confirmed",
-  "shipmentsMarkReached": "Reached",
-  "shipmentsReachTitle": "Mark as reached?",
-  "shipmentsReachMessage": "The vendor will record what was received.",
-  "shipmentsReachedDone": "Marked as reached",
-
-  "schemesTitle": "Schemes",
-  "@schemesTitle": { "description": "App bar title of the schemes screen" },
-
-  "schemesList": "Schemes",
-  "@schemesList": { "description": "Title of the SchemeModel list" },
-
-  "schemesEmpty": "No schemes yet",
-  "@schemesEmpty": { "description": "Shown when there is no SchemeModel" },
-
-  "schemesName": "Scheme",
-  "@schemesName": { "description": "Label of the name row" },
-
-  "schemesCode": "Code",
-  "@schemesCode": { "description": "Label of the code row" },
-
-  "schemesIsOpen": "Open for applications",
-  "@schemesIsOpen": { "description": "Label of the isOpen row" },
-
-  "schemesEndsOn": "Closes on",
-  "@schemesEndsOn": { "description": "Label of the endsOn row" },
-
-  "schemesSchemeDetailTitle": "Scheme",
-  "@schemesSchemeDetailTitle": { "description": "App bar title of the scheme_detail screen" },
-
-  "schemesSchemeDetailDetails": "Scheme Details",
-  "@schemesSchemeDetailDetails": { "description": "Title of the SchemeModel card" },
-
-  "schemesSchemeDetailCode": "Code",
-  "@schemesSchemeDetailCode": { "description": "Label of the code row" },
-
-  "schemesSchemeDetailIsOpen": "Open for applications",
-  "@schemesSchemeDetailIsOpen": { "description": "Label of the isOpen row" },
-
-  "schemesSchemeDetailStartsOn": "Opens on",
-  "@schemesSchemeDetailStartsOn": { "description": "Label of the startsOn row" },
-
-  "schemesSchemeDetailEndsOn": "Closes on",
-  "@schemesSchemeDetailEndsOn": { "description": "Label of the endsOn row" },
-
-  "schemesSchemeDetailSubsidyAmount": "Subsidy",
-  "@schemesSchemeDetailSubsidyAmount": { "description": "Label of the subsidyAmount row" },
-
-  "schemesSchemeDetailFundingSource": "Funded by",
-  "@schemesSchemeDetailFundingSource": { "description": "Label of the fundingSource row" },
-
-  "schemesSchemeDetailFinancialYear": "Financial year",
-  "@schemesSchemeDetailFinancialYear": { "description": "Label of the financialYear row" },
-
-  "schemesSchemeDetailDescription": "Description",
-  "@schemesSchemeDetailDescription": { "description": "Label of the description row" },
-
-  "schemesSchemeDetailEligibility": "Eligibility",
-  "@schemesSchemeDetailEligibility": { "description": "Label of the eligibility row" },
-
-  "schemesSchemeDetailApplicationProcess": "How to apply",
-  "@schemesSchemeDetailApplicationProcess": { "description": "Label of the applicationProcess row" },
-
-  "schemesMyApplicationsTitle": "My Applications",
-  "@schemesMyApplicationsTitle": { "description": "App bar title of the my_applications screen" },
-  "schemesMyApplications": "My applications",
-  "schemesApplicationsCount": "Applications",
-  "schemesRequiredDocuments": "Documents you will need",
-  "schemesFiles": "Scheme files",
-  "schemesFile": "File",
-  "schemesDistricts": "Where it applies",
-  "schemesApply": "Apply",
-  "schemesApplyTitle": "Apply to this scheme?",
-  "schemesApplyMessage": "Your application goes to the officers for review.",
-  "schemesApplied": "Application submitted",
-  "schemesYourApplication": "Your application",
-  "schemesApplyMessageDocuments": "Your application goes to the officers for review. Then upload these documents from My applications: {documents}",
-  "@schemesApplyMessageDocuments": {"placeholders": {"documents": {"type": "String"}}},
-  "schemesStatus": "Status",
-  "schemesAppliedOn": "Applied on",
-  "schemesDecisionNote": "Officer's note",
-  "schemesAmountApproved": "Approved",
-  "schemesAmountDisbursed": "Disbursed",
-  "schemesNotUploaded": "Not uploaded",
-  "schemesUpload": "Upload",
-  "schemesReplace": "Replace",
-  "schemesUploaded": "Document uploaded",
-  "schemesFileTooLarge": "Choose a file of 5 MB or less",
-  "schemesWithdraw": "Withdraw",
-  "schemesWithdrawTitle": "Withdraw this application?",
-  "schemesWithdrawMessage": "The officers will stop reviewing it. You can't undo this.",
-  "schemesWithdrawn": "Application withdrawn",
-  "schemesNoApplications": "No applications yet",
-  "schemesNoApplicationsMessage": "Open a scheme and tap Apply.",
-  "schemesUploadTitle": "Upload {document}?",
-  "@schemesUploadTitle": {"placeholders": {"document": {"type": "String"}}},
-
-  "supportTitle": "Help Desk",
-  "@supportTitle": { "description": "App bar title of the support screen" },
-
-  "supportTicketDetailTitle": "Ticket",
-  "@supportTicketDetailTitle": { "description": "App bar title of the ticket_detail screen" },
-
-  "supportCreateTicketTitle": "New Ticket",
-  "@supportCreateTicketTitle": { "description": "App bar title of the create_ticket screen" },
-
-  "helpDeskQueueSummaryTitle": "Help Desk",
-  "@helpDeskQueueSummaryTitle": { "description": "App bar title of the queue_summary screen" },
-
-  "supportList": "Tickets",
-  "@supportList": { "description": "Title of the TicketModel list" },
-
-  "supportEmpty": "No tickets yet",
-  "@supportEmpty": { "description": "Shown when there is no TicketModel" },
-
-  "supportNumber": "Number",
-  "@supportNumber": { "description": "Label of the number row" },
-
-  "supportSubject": "Subject",
-  "@supportSubject": { "description": "Label of the subject row" },
-
-  "supportCreatedAt": "Asked on",
-  "@supportCreatedAt": { "description": "Label of the createdAt row" },
-
-  "supportTicketDetailDetails": "Ticket Details",
-  "@supportTicketDetailDetails": { "description": "Title of the TicketModel card" },
-
-  "supportTicketDetailNumber": "Number",
-  "@supportTicketDetailNumber": { "description": "Label of the number row" },
-
-  "supportTicketDetailSubject": "Subject",
-  "@supportTicketDetailSubject": { "description": "Label of the subject row" },
-
-  "supportTicketDetailQuestion": "Question",
-  "@supportTicketDetailQuestion": { "description": "Label of the question row" },
-
-  "supportTicketDetailOutcome": "Outcome",
-  "@supportTicketDetailOutcome": { "description": "Label of the outcome row" },
-
-  "supportTicketDetailCreatedAt": "Asked on",
-  "@supportTicketDetailCreatedAt": { "description": "Label of the createdAt row" },
-
-  "supportTicketDetailResolvedAt": "Resolved on",
-  "@supportTicketDetailResolvedAt": { "description": "Label of the resolvedAt row" },
-
-  "supportCreateTicketCategoryId": "Category",
-  "@supportCreateTicketCategoryId": { "description": "Label of the category_id input" },
-
-  "supportCreateTicketSubject": "Subject",
-  "@supportCreateTicketSubject": { "description": "Label of the subject input" },
-
-  "supportCreateTicketQuestion": "Question",
-  "@supportCreateTicketQuestion": { "description": "Label of the question input" },
-
-  "supportCreateTicketCropId": "Crop",
-  "@supportCreateTicketCropId": { "description": "Label of the crop_id input" },
-
-  "supportCreateTicketPhoto": "Photo",
-  "@supportCreateTicketPhoto": { "description": "Label of the photo input" },
-
-  "supportCreateTicketDone": "Question sent",
-  "@supportCreateTicketDone": { "description": "Shown when the create ticket form was sent" },
-
-  "helpDeskQueueSummaryDetails": "My queue",
-  "@helpDeskQueueSummaryDetails": { "description": "Title of the QueueSummaryModel card" },
-
-  "helpDeskQueueSummaryOpen": "My open tickets",
-  "@helpDeskQueueSummaryOpen": { "description": "Label of the open row" },
-
-  "helpDeskQueueSummaryOverdueFollowUps": "My overdue follow-ups",
-  "@helpDeskQueueSummaryOverdueFollowUps": { "description": "Label of the overdueFollowUps row" },
-
-  "helpDeskQueueSummaryResolvedToday": "Resolved today",
-  "@helpDeskQueueSummaryResolvedToday": { "description": "Label of the resolvedToday row" },
-
-  "helpDeskQueueSummaryUnassigned": "Waiting for an agent",
-  "@helpDeskQueueSummaryUnassigned": { "description": "Label of the unassigned row" },
-  "supportAsk": "Ask a question",
-  "supportCallCenter": "Call center",
-  "supportNoNumber": "No number for this district yet",
-  "supportCallBack": "Request a call back",
-  "supportCallBackMessage": "An agent will call you.",
-  "supportCallBackSend": "Request call",
-  "supportCallBackQuestion": "What is it about? (optional)",
-  "supportCallBackDone": "Call back requested",
-  "supportStatus": "Status",
-  "supportReplies": "Replies",
-  "supportNoReplies": "No replies yet",
-
-  "productionTitle": "Production",
-  "@productionTitle": { "description": "App bar title of the production screen" },
-
-  "productionDetails": "Summary",
-  "@productionDetails": { "description": "Title of the ProductionInsightsModel card" },
-
-  "productionFinancialYear": "Financial year",
-  "@productionFinancialYear": { "description": "Label of the financialYear row" },
-
-  "productionTotalTonnes": "Total (tonnes)",
-  "@productionTotalTonnes": { "description": "Label of the totalTonnes row" },
-  "productionMonth": "Month",
-  "productionAllMonths": "All months",
-  "productionCrop": "Crop",
-  "productionAllCrops": "All crops",
-  "productionByMonth": "Tonnes by month",
-  "productionByCrop": "By crop",
-  "productionEmpty": "No production recorded",
-  "productionTonnes": "{amount} tonnes",
-  "productionRecords": "{count, plural, one{1 record} other{{count} records}}",
-  "productionDistricts": "{count, plural, one{1 district} other{{count} districts}}",
-  "@productionTonnes": {"placeholders": {"amount": {"type": "String"}}},
-  "@productionRecords": {"placeholders": {"count": {"type": "int"}}},
-  "@productionDistricts": {"placeholders": {"count": {"type": "int"}}},
-
-  "adminCommunicationAdminNoticesTitle": "Manage Notices",
-  "@adminCommunicationAdminNoticesTitle": { "description": "App bar title of the admin_notices screen" },
-
-  "adminCommunicationAdminAlertsTitle": "Manage Alerts",
-  "@adminCommunicationAdminAlertsTitle": { "description": "App bar title of the admin_alerts screen" },
-
-  "adminCommunicationAddNoticeTitle": "New Notice",
-  "@adminCommunicationAddNoticeTitle": { "description": "App bar title of the add_notice screen" },
-
-  "adminCommunicationEditNoticeTitle": "Edit Notice",
-  "@adminCommunicationEditNoticeTitle": { "description": "App bar title of the edit_notice screen" },
-
-  "adminCommunicationAddAlertTitle": "New Alert",
-  "@adminCommunicationAddAlertTitle": { "description": "App bar title of the add_alert screen" },
-
-  "adminCommunicationEditAlertTitle": "Edit Alert",
-  "@adminCommunicationEditAlertTitle": { "description": "App bar title of the edit_alert screen" },
-
-  "adminCommunicationAdminNoticesList": "Admin Notices",
-  "@adminCommunicationAdminNoticesList": { "description": "Title of the AdminNoticeModel list" },
-
-  "adminCommunicationAdminNoticesEmpty": "No notices yet",
-  "@adminCommunicationAdminNoticesEmpty": { "description": "Shown when there is no AdminNoticeModel" },
-
-  "adminCommunicationAdminNoticesPublishedAt": "Published on",
-  "@adminCommunicationAdminNoticesPublishedAt": { "description": "Label of the publishedAt row" },
-
-  "adminCommunicationAdminNoticesExpiresAt": "Expires on",
-  "@adminCommunicationAdminNoticesExpiresAt": { "description": "Label of the expiresAt row" },
-
-  "adminCommunicationAdminAlertsList": "Admin Alerts",
-  "@adminCommunicationAdminAlertsList": { "description": "Title of the AdminAlertModel list" },
-
-  "adminCommunicationAdminAlertsEmpty": "No alerts yet",
-  "@adminCommunicationAdminAlertsEmpty": { "description": "Shown when there is no AdminAlertModel" },
-
-  "adminCommunicationAdminAlertsStartsOn": "From",
-  "@adminCommunicationAdminAlertsStartsOn": { "description": "Label of the startsOn row" },
-
-  "adminCommunicationAdminAlertsEndsOn": "Until",
-  "@adminCommunicationAdminAlertsEndsOn": { "description": "Label of the endsOn row" },
-
-  "adminCommunicationAddNoticeCategoryId": "Category",
-  "@adminCommunicationAddNoticeCategoryId": { "description": "Label of the category_id input" },
-
-  "adminCommunicationAddNoticeBody": "Text",
-  "@adminCommunicationAddNoticeBody": { "description": "Label of the body input" },
-
-  "adminCommunicationAddNoticePriority": "Priority",
-  "@adminCommunicationAddNoticePriority": { "description": "Label of the priority input" },
-
-  "adminCommunicationAddNoticeExpiresOn": "Expires on",
-  "@adminCommunicationAddNoticeExpiresOn": { "description": "Label of the expires_on input" },
-
-  "adminCommunicationAddNoticeDone": "Notice saved as a draft",
-  "@adminCommunicationAddNoticeDone": { "description": "Shown when the add notice form was sent" },
-
-  "adminCommunicationEditNoticeCategoryId": "Category",
-  "@adminCommunicationEditNoticeCategoryId": { "description": "Label of the category_id input" },
-
-  "adminCommunicationEditNoticeBody": "Text",
-  "@adminCommunicationEditNoticeBody": { "description": "Label of the body input" },
-
-  "adminCommunicationEditNoticePriority": "Priority",
-  "@adminCommunicationEditNoticePriority": { "description": "Label of the priority input" },
-
-  "adminCommunicationEditNoticeExpiresOn": "Expires on",
-  "@adminCommunicationEditNoticeExpiresOn": { "description": "Label of the expires_on input" },
-
-  "adminCommunicationEditNoticeDone": "Notice updated",
-  "@adminCommunicationEditNoticeDone": { "description": "Shown when the edit notice form was sent" },
-
-  "adminCommunicationAddAlertCategoryId": "Category",
-  "@adminCommunicationAddAlertCategoryId": { "description": "Label of the category_id input" },
-
-  "adminCommunicationAddAlertDistrictId": "District",
-  "@adminCommunicationAddAlertDistrictId": { "description": "Label of the district_id input" },
-
-  "adminCommunicationAddAlertDescription": "Description",
-  "@adminCommunicationAddAlertDescription": { "description": "Label of the description input" },
-
-  "adminCommunicationAddAlertSeverity": "Severity",
-  "@adminCommunicationAddAlertSeverity": { "description": "Label of the severity input" },
-
-  "adminCommunicationAddAlertStartsOn": "Starts on",
-  "@adminCommunicationAddAlertStartsOn": { "description": "Label of the starts_on input" },
-
-  "adminCommunicationAddAlertEndsOn": "Ends on",
-  "@adminCommunicationAddAlertEndsOn": { "description": "Label of the ends_on input" },
-
-  "adminCommunicationAddAlertDone": "Alert saved as a draft",
-  "@adminCommunicationAddAlertDone": { "description": "Shown when the add alert form was sent" },
-
-  "adminCommunicationEditAlertCategoryId": "Category",
-  "@adminCommunicationEditAlertCategoryId": { "description": "Label of the category_id input" },
-
-  "adminCommunicationEditAlertDistrictId": "District",
-  "@adminCommunicationEditAlertDistrictId": { "description": "Label of the district_id input" },
-
-  "adminCommunicationEditAlertDescription": "Description",
-  "@adminCommunicationEditAlertDescription": { "description": "Label of the description input" },
-
-  "adminCommunicationEditAlertSeverity": "Severity",
-  "@adminCommunicationEditAlertSeverity": { "description": "Label of the severity input" },
-
-  "adminCommunicationEditAlertStartsOn": "Starts on",
-  "@adminCommunicationEditAlertStartsOn": { "description": "Label of the starts_on input" },
-
-  "adminCommunicationEditAlertEndsOn": "Ends on",
-  "@adminCommunicationEditAlertEndsOn": { "description": "Label of the ends_on input" },
-
-  "adminCommunicationEditAlertDone": "Alert updated",
-  "@adminCommunicationEditAlertDone": { "description": "Shown when the edit alert form was sent" },
-  "adminTitle": "Title",
-  "adminStatus": "Status",
-  "adminEdit": "Edit",
-  "adminPublish": "Publish",
-  "adminArchive": "Archive",
-  "adminRestore": "Restore",
-  "adminActivate": "Activate",
-  "adminAlertCancel": "Cancel alert",
-  "adminAlertStatewide": "Statewide",
-  "adminDeleteWarning": "This can't be undone.",
-  "adminAlertCancelWarning": "A cancelled alert can't be edited or activated again.",
-  "adminDone": "Saved",
-  "adminNoticeFormattingLost": "This notice has formatting. Changing the text here saves it as plain text.",
-
-  "profileTitle": "Profile",
-  "@profileTitle": { "description": "App bar title of the profile screen" },
-
-  "profileEditProfileTitle": "Edit Profile",
-  "@profileEditProfileTitle": { "description": "App bar title of the edit_profile screen" },
-
-  "profileEditProfileName": "Name",
-  "@profileEditProfileName": { "description": "Label of the name input" },
-
-  "profileEditProfileEmail": "Email",
-  "@profileEditProfileEmail": { "description": "Label of the email input" },
-
-  "profileEditProfileGender": "Gender",
-  "@profileEditProfileGender": { "description": "Label of the gender input" },
-
-  "profileEditProfileDateOfBirth": "Date of birth",
-  "@profileEditProfileDateOfBirth": { "description": "Label of the date_of_birth input" },
-
-  "profileEditProfileVillage": "Village",
-  "@profileEditProfileVillage": { "description": "Label of the village input" },
-
-  "profileEditProfileAddress": "Address",
-  "@profileEditProfileAddress": { "description": "Label of the address input" },
-
-  "profileEditProfileLandAreaHa": "Land (ha)",
-  "@profileEditProfileLandAreaHa": { "description": "Label of the land_area_ha input" },
-
-  "profileEditProfileLandOwnership": "Land ownership",
-  "@profileEditProfileLandOwnership": { "description": "Label of the land_ownership input" },
-
-  "profileEditProfileDone": "Profile updated",
-  "@profileEditProfileDone": { "description": "Shown when the edit profile form was sent" },
-  "profileAccount": "Account",
-  "profileRole": "Role",
-  "profilePhone": "Phone",
-  "profileFarmer": "Farmer details",
-  "profileCode": "Farmer code",
-  "profileVerified": "Verified",
-  "profileDistricts": "Districts",
-  "profileBlocks": "Blocks",
-  "profileNotSet": "Not set",
-  "profileVerifyAgain": "You are verified. Changing your details may mean you need verifying again.",
-  "profileChangePassword": "Change password",
-
-  "meetingsTitle": "Meetings",
-  "@meetingsTitle": { "description": "App bar title of the meetings screen" },
-
-  "facilitiesTitle": "Facilities",
-  "@facilitiesTitle": { "description": "App bar title of the facilities screen" },
-
-  "facilitiesFacilityStatsTitle": "Statistics",
-  "@facilitiesFacilityStatsTitle": { "description": "App bar title of the facility_stats screen" },
-
-  "meetingsList": "Meetings",
-  "@meetingsList": { "description": "Title of the MeetingModel list" },
-
-  "meetingsEmpty": "No upcoming meetings",
-  "@meetingsEmpty": { "description": "Shown when there is no MeetingModel" },
-
-  "meetingsAgenda": "Agenda",
-  "@meetingsAgenda": { "description": "Label of the agenda row" },
-
-  "meetingsStartsAt": "Starts",
-  "@meetingsStartsAt": { "description": "Label of the startsAt row" },
-
-  "facilitiesList": "Facilities",
-  "@facilitiesList": { "description": "Title of the FacilityModel list" },
-
-  "facilitiesEmpty": "No facilities yet",
-  "@facilitiesEmpty": { "description": "Shown when there is no FacilityModel" },
-
-  "facilitiesName": "Name",
-  "@facilitiesName": { "description": "Label of the name row" },
-
-  "facilitiesAddress": "Address",
-  "@facilitiesAddress": { "description": "Label of the address row" },
-
-  "facilitiesFacilityStatsDetails": "Summary",
-  "@facilitiesFacilityStatsDetails": { "description": "Title of the FacilityStatsModel card" },
-
-  "facilitiesFacilityStatsTotal": "Total",
-  "@facilitiesFacilityStatsTotal": { "description": "Label of the total row" },
-
-  "facilitiesFacilityStatsOperational": "Operational",
-  "@facilitiesFacilityStatsOperational": { "description": "Label of the operational row" },
-  "meetingsChoose": "Choose a district to see its meetings",
-  "meetingsStatus": "Status",
-  "meetingsRescheduled": "moved from {date}",
-  "meetingsJoin": "Join",
-  "facilitiesType": "Type",
-  "facilitiesAllTypes": "All types",
-  "facilitiesAllDistricts": "All districts",
-  "facilitiesStatus": "Status",
-  "facilitiesOperational": "Operational",
-  "facilitiesNotOperational": "Not operational",
-  "facilitiesCapacity": "Capacity",
-  "facilitiesTonnesPerDay": "{amount} tonnes/day",
-  "facilitiesSqm": "{amount} m² storage",
-  "facilitiesProducts": "Products",
-  "facilitiesByType": "By type",
-  "facilitiesByDistrict": "By district",
-  "facilitiesWorking": "{working} of {total} operational",
-  "@meetingsRescheduled": {"placeholders": {"date": {"type": "String"}}},
-  "@facilitiesTonnesPerDay": {"placeholders": {"amount": {"type": "String"}}},
-  "@facilitiesSqm": {"placeholders": {"amount": {"type": "String"}}},
-  "@facilitiesWorking": {"placeholders": {"working": {"type": "int"}, "total": {"type": "int"}}},
-
-  "cropDetectorTitle": "AI Crop Detector",
-  "@cropDetectorTitle": { "description": "App bar title of the crop_detector screen" },
-  "cropDetectorGallery": "Gallery",
-  "cropDetectorCamera": "Camera",
-  "cropDetectorAgain": "Scan again",
-  "cropDetectorNoAccess": "Allow access to the camera or photos in Settings",
-  "cropDetectorGuide": "Scan a crop",
-  "cropDetectorGuideLight": "Light",
-  "cropDetectorGuideLightText": "Use good natural light and keep the plant in focus",
-  "cropDetectorGuideFocus": "Subject",
-  "cropDetectorGuideFocusText": "Show one plant and avoid a busy background",
-  "cropDetectorGuidePrivacy": "Your photo",
-  "cropDetectorGuidePrivacyText": "It is sent to Plantix to be checked",
-  "cropDetectorAnalysing": "Checking the crop. This may take a moment.",
-  "cropDetectorResult": "Result",
-  "cropDetectorHealth": "Crop health",
-  "cropDetectorCrop": "Crop",
-  "cropDetectorPhoto": "Photo quality",
-  "cropDetectorFocus": "Focus",
-  "cropDetectorDistance": "Distance",
-  "cropDetectorNotice": "Note",
-  "cropDetectorNoDiagnosis": "No diagnosis was found for this photo",
-  "cropDetectorUnknown": "Unknown diagnosis",
-  "cropDetectorLikelihood": "Likelihood",
-  "cropDetectorSimilar": "Similar cases",
-  "cropDetectorSigns": "Quick signs",
-  "cropDetectorDescription": "Description",
-  "cropDetectorPrevention": "Preventive measures",
-  "cropDetectorOrganic": "Organic treatment",
-  "cropDetectorChemical": "Chemical treatment",
-  "cropDetectorDisclaimer": "An AI result can be wrong. Ask an officer before treating your crop.",
-
-  "farmingAssistantTitle": "AI Farming Assistant",
-  "@farmingAssistantTitle": { "description": "App bar title of the farming_assistant screen" },
-  "farmingAssistantHello": "Hello, I am Kheti Manu",
-  "farmingAssistantIntro": "Ask me about crops, diseases, equipment and farming practices.",
-  "farmingAssistantPromptDisease": "How to control leaf spot disease?",
-  "farmingAssistantPromptBanana": "Tell me about growing bananas",
-  "farmingAssistantThinking": "Thinking…",
-  "farmingAssistantHint": "Message Kheti Manu",
-  "farmingAssistantSend": "Send",
-  "farmingAssistantDisclaimer": "AI answers can be wrong. Ask an officer when it matters.",
-  "farmingAssistantNew": "New chat",
-  "farmingAssistantStop": "Stop typing",
-  "farmingAssistantCopy": "Copy",
-  "farmingAssistantCopied": "Copied",
-
-  "nationalFarmingAiAssistantTitle": "National Farming AI Assistant",
-  "@nationalFarmingAiAssistantTitle": { "description": "App bar title of the national_farming_ai_assistant screen" },
-  "nationalFarmingAiAssistantHello": "Ask the National Farming AI Assistant",
-  "nationalFarmingAiAssistantIntro": "Crop advice, pests and diseases, and mandi prices from the national farming service.",
-  "nationalFarmingAiAssistantPromptPest": "How to control fall armyworm in maize?",
-  "nationalFarmingAiAssistantPromptPrice": "What is today's mandi price of ginger in Dimapur?",
-  "nationalFarmingAiAssistantHint": "Ask about your crop",
-  "nationalFarmingAiAssistantAddPhoto": "Add a crop photo",
-  "nationalFarmingAiAssistantPhoto": "Crop photo",
-  "nationalFarmingAiAssistantRemovePhoto": "Remove photo",
-  "nationalFarmingAiAssistantPhotoQuestion": "What disease does this plant have and how do I treat it?",
-  "nationalFarmingAiAssistantLanguage": "Answer language",
-  "nationalFarmingAiAssistantNearMe": "Near me",
-  "nationalFarmingAiAssistantNearMeHelp": "Sends your farm's or district's rough location for nearby mandi prices",
-  "cropAskAi": "Ask AI about this crop",
-  "pushView": "View",
-  "geoMap": "Geo Map"
+  "@valueNo": {
+    "description": "A false value"
+  },
+  "pushView": "View"
 }

@@ -6,22 +6,8 @@ import 'package:super_flutter/features/auth/session/bloc/auth_state.dart';
 import 'package:super_flutter/domain/auth/entities/access_policy.dart';
 import 'package:super_flutter/features/dashboard/routes/dashboard_route_names.dart';
 // sf:feature-routes-imports:begin
-import 'package:super_flutter/features/admin_communication/routes/admin_communication_routes.dart';
 import 'package:super_flutter/features/auth/routes/auth_routes.dart';
-import 'package:super_flutter/features/communication/routes/communication_routes.dart';
-import 'package:super_flutter/features/crop_detector/routes/crop_detector_routes.dart';
-import 'package:super_flutter/features/crops/routes/crops_routes.dart';
-import 'package:super_flutter/features/facilities/routes/facilities_routes.dart';
-import 'package:super_flutter/features/farming_assistant/routes/farming_assistant_routes.dart';
-import 'package:super_flutter/features/geo_map/routes/geo_map_routes.dart';
-import 'package:super_flutter/features/iot/routes/iot_routes.dart';
-import 'package:super_flutter/features/meetings/routes/meetings_routes.dart';
-import 'package:super_flutter/features/profile/routes/profile_routes.dart';
-import 'package:super_flutter/features/super_awesome/routes/super_awesome_routes.dart';
-import 'package:super_flutter/features/support/routes/support_routes.dart';
 import 'package:super_flutter/features/ui_gallery/routes/ui_gallery_routes.dart';
-import 'package:super_flutter/features/national_farming_ai_assistant/routes/national_farming_ai_assistant_routes.dart';
-
 // sf:feature-routes-imports:end
 import '../access/app_features.dart';
 import '../access/feature_registry.dart';
@@ -66,21 +52,8 @@ GoRouter createRouter({
       ),
       buildAppShellRoute(),
       // sf:feature-routes:begin
-      ...buildAdminCommunicationRoutes(),
       ...buildAuthRoutes(),
-      ...buildCommunicationRoutes(),
-      ...buildCropDetectorRoutes(),
-      ...buildCropsRoutes(),
-      ...buildFacilitiesRoutes(),
-      ...buildFarmingAssistantRoutes(),
-      ...buildGeoMapRoutes(),
-      ...buildIotRoutes(),
-      ...buildMeetingsRoutes(),
-      ...buildProfileRoutes(),
-      ...buildSuperAwesomeRoutes(),
-      ...buildSupportRoutes(),
       ...buildUiGalleryRoutes(),
-      ...buildNationalFarmingAiAssistantRoutes(),
       // sf:feature-routes:end
     ]),
   );

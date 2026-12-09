@@ -2,7 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:super_flutter/app/startup/remote_app_settings.dart';
 
 void main() {
-  const package = 'tech.sumato.solaragent';
+  const package = 'com.example.super_flutter';
   final config = <String, dynamic>{
     package: {
       'api': 'https://skyrossolar.com',

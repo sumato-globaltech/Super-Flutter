@@ -6,8 +6,8 @@ import 'package:super_flutter/domain/auth/entities/user.dart';
 void main() {
   const farmer = AccessPolicy(
     isSignedIn: true,
-    role: Roles.farmer,
-    permissions: {Permissions.shipmentsRequest},
+    role: 'farmer',
+    permissions: {'shipments.request'},
     profileActive: true,
   );
 
@@ -19,15 +19,15 @@ void main() {
     });
 
     test('role, permission and profile check the policy', () {
-      expect(const AccessRule.role(Roles.farmer).allows(farmer), isTrue);
-      expect(const AccessRule.role(Roles.driver).allows(farmer), isFalse);
+      expect(const AccessRule.role('farmer').allows(farmer), isTrue);
+      expect(const AccessRule.role('driver').allows(farmer), isFalse);
       expect(
-        const AccessRule.permission(Permissions.shipmentsRequest)
+        const AccessRule.permission('shipments.request')
             .allows(farmer),
         isTrue,
       );
       expect(
-        const AccessRule.permission(Permissions.helpdeskManage).allows(farmer),
+        const AccessRule.permission('helpdesk.manage').allows(farmer),
         isFalse,
       );
       expect(const AccessRule.profile().allows(farmer), isTrue);
@@ -37,12 +37,12 @@ void main() {
       const forged = AccessPolicy(
         isSignedIn: false,
         role: Roles.admin,
-        permissions: {Permissions.helpdeskManage},
+        permissions: {'helpdesk.manage'},
         profileActive: true,
       );
       expect(const AccessRule.role(Roles.admin).allows(forged), isFalse);
       expect(
-        const AccessRule.permission(Permissions.helpdeskManage).allows(forged),
+        const AccessRule.permission('helpdesk.manage').allows(forged),
         isFalse,
       );
       expect(const AccessRule.profile().allows(forged), isFalse);
@@ -50,17 +50,17 @@ void main() {
 
     test('any and all combine rules', () {
       const anyProduction = AccessRule.any([
-        AccessRule.permission(Permissions.productionView),
-        AccessRule.permission(Permissions.productionManage),
+        AccessRule.permission('production.view'),
+        AccessRule.permission('production.manage'),
       ]);
       const farmerWithProfile = AccessRule.all([
-        AccessRule.role(Roles.farmer),
+        AccessRule.role('farmer'),
         AccessRule.profile(),
       ]);
       const manager = AccessPolicy(
         isSignedIn: true,
-        role: Roles.districtOfficer,
-        permissions: {Permissions.productionManage},
+        role: 'district_officer',
+        permissions: {'production.manage'},
       );
 
       expect(anyProduction.allows(manager), isTrue);
@@ -68,7 +68,7 @@ void main() {
       expect(farmerWithProfile.allows(farmer), isTrue);
       expect(
         farmerWithProfile.allows(
-          const AccessPolicy(isSignedIn: true, role: Roles.farmer),
+          const AccessPolicy(isSignedIn: true, role: 'farmer'),
         ),
         isFalse,
       );
@@ -81,8 +81,8 @@ void main() {
 
     test('rules compare by value', () {
       expect(
-        const AccessRule.role(Roles.farmer),
-        const AccessRule.role(Roles.farmer),
+        const AccessRule.role('farmer'),
+        const AccessRule.role('farmer'),
       );
       expect(
         const AccessRule.all([AccessRule.profile()]),
@@ -97,14 +97,14 @@ void main() {
         id: '1',
         name: 'Farmer',
         email: 'f@example.test',
-        role: UserRole(value: Roles.farmer, label: 'Farmer'),
-        permissions: {Permissions.shipmentsRequest},
+        role: UserRole(value: 'farmer', label: 'Farmer'),
+        permissions: {'shipments.request'},
         profileActive: true,
       );
 
       expect(AccessPolicy.fromUser(user), farmer);
       expect(
-        AccessPolicy.fromUser(user).can(Permissions.shipmentsRequest),
+        AccessPolicy.fromUser(user).can('shipments.request'),
         isTrue,
       );
     });

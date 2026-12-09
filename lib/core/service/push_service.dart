@@ -3,19 +3,19 @@ import 'dart:async';
 import 'package:injectable/injectable.dart';
 import 'package:super_flutter/core/logging/app_logger.dart';
 import 'package:super_flutter/core/service/device_info_service.dart';
+import 'package:super_flutter/core/service/device_registration_api.dart';
 import 'package:super_flutter/core/service/push_messaging.dart';
-import 'package:super_flutter/data/communication/sources/remote/communication_remote_data_source.dart';
 import 'package:super_flutter/features/auth/session/bloc/auth_cubit.dart';
 import 'package:super_flutter/features/auth/session/bloc/auth_state.dart';
 
-/// Keeps dam's list of this user's devices right: registered while signed
+/// Keeps the server's list of this user's devices right: registered while signed
 /// in, removed on sign-out.
 @lazySingleton
 class PushService {
   PushService(
     this._messaging,
     this._authCubit,
-    this._communicationRemoteDataSource,
+    this._deviceRegistration,
     this._deviceInfo,
     this._logger,
   );
@@ -24,7 +24,7 @@ class PushService {
 
   final PushMessaging _messaging;
   final AuthCubit _authCubit;
-  final CommunicationRemoteDataSource _communicationRemoteDataSource;
+  final DeviceRegistrationApi _deviceRegistration;
   final DeviceInfoService _deviceInfo;
   final AppLogger _logger;
 
@@ -32,7 +32,7 @@ class PushService {
   Future<void> _last = Future.value();
   bool _started = false;
 
-  /// The user and token dam already knows.
+  /// The user and token the server already knows.
   (String, String)? _registered;
 
   void start() {
@@ -53,7 +53,7 @@ class PushService {
     _registered = null;
     if (token == null) return;
     try {
-      await _communicationRemoteDataSource
+      await _deviceRegistration
           .deleteDevice(token: token)
           .timeout(_removeTimeout);
     } on Object catch (error) {
@@ -80,7 +80,7 @@ class PushService {
       if (!await _messaging.askPermission()) return;
       final token = await _messaging.token();
       if (token == null || _registered == (user, token)) return;
-      final saved = await _communicationRemoteDataSource.createDevice(
+      final saved = await _deviceRegistration.createDevice(
         token: token,
         platform: _messaging.platform!,
         deviceName: await _deviceInfo.deviceName(),

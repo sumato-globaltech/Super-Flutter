@@ -24,8 +24,8 @@ const _farmer = User(
   id: '1',
   name: 'Farmer',
   email: 'farmer@example.test',
-  role: UserRole(value: Roles.farmer, label: 'Farmer'),
-  permissions: {Permissions.shipmentsRequest},
+  role: UserRole(value: 'farmer', label: 'Farmer'),
+  permissions: {'shipments.request'},
   profileActive: true,
 );
 
@@ -70,8 +70,8 @@ void main() {
       const AuthState(status: AuthStatus.authenticated, user: _farmer),
     ],
     verify: (c) {
-      expect(c.state.access.role, Roles.farmer);
-      expect(c.state.access.can(Permissions.shipmentsRequest), isTrue);
+      expect(c.state.access.role, 'farmer');
+      expect(c.state.access.can('shipments.request'), isTrue);
     },
   );
 
@@ -125,7 +125,7 @@ void main() {
           id: '1',
           name: 'Farmer',
           email: 'farmer@example.test',
-          role: UserRole(value: Roles.farmer, label: 'Farmer'),
+          role: UserRole(value: 'farmer', label: 'Farmer'),
         ),
       );
       await c.refreshUser();
@@ -152,8 +152,8 @@ void main() {
       id: '1',
       name: 'Farmer',
       email: 'farmer@example.test',
-      role: UserRole(value: Roles.farmer, label: 'Farmer'),
-      permissions: {Permissions.shipmentsRequest, 'markets.view'},
+      role: UserRole(value: 'farmer', label: 'Farmer'),
+      permissions: {'shipments.request', 'markets.view'},
       profileActive: true,
     );
 
